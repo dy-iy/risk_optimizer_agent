@@ -1,0 +1,59 @@
+{
+  "dataset": "WRENCH/YouTube",
+  "revision": "d1185f6cfba8d5ace2a39229799cb3f1c136bf66",
+  "sources": {
+    "train": {
+      "url": "https://huggingface.co/datasets/jieyuz2/WRENCH/resolve/d1185f6cfba8d5ace2a39229799cb3f1c136bf66/classification/youtube/train.json",
+      "sha256": "8c487acf4e3e16b340e28f3633d5613f83c4db2d3b287e4341c86ff8f2192705"
+    },
+    "valid": {
+      "url": "https://huggingface.co/datasets/jieyuz2/WRENCH/resolve/d1185f6cfba8d5ace2a39229799cb3f1c136bf66/classification/youtube/valid.json",
+      "sha256": "01d28d71c48e34bdde0566a9eead1d9694baa4eae176cea6d979bb59c4516df3"
+    },
+    "test": {
+      "url": "https://huggingface.co/datasets/jieyuz2/WRENCH/resolve/d1185f6cfba8d5ace2a39229799cb3f1c136bf66/classification/youtube/test.json",
+      "sha256": "ef04412aee047657e41d7ad1411f11d05fce13b642bf1bec8897d138343ee12d"
+    }
+  },
+  "n_samples": 1986,
+  "counts": {
+    "train": 1686,
+    "valid": 50,
+    "test": 250
+  },
+  "csv_sha256": {
+    "train": "a5f18c66c9e16034e4c65c8635f0b02488a44938e5bcea21d7dab315bcbebdb7",
+    "valid": "612c98cb399f65582da9a163840f573bf076c733818ab5f45fd05ffb8894b73e",
+    "test": "0f9cf4f3c86f406a49a17a48fd6ac55009369337bdffb61a8784e1e488caf598"
+  },
+  "class_counts": {
+    "valid": {
+      "ham": 27,
+      "spam": 23
+    },
+    "test": {
+      "ham": 132,
+      "spam": 118
+    }
+  },
+  "roles": {
+    "train": "仅用 LF 投票拟合弱监督模型，不保存金标",
+    "valid": "低资源开发集（从原始 120 条分层嵌套抽取 50 条），用于指标、错例和 LF 质量反馈",
+    "test": "仅评价，不进入 agent 反馈或模型拟合"
+  },
+  "sampling": "保持原始 train 和 test 不变；从原始 120 条 valid 中按类别比例嵌套分层抽样 50 条（seed=42，满足 dev_50 ⊂ dev_100），保留原始样本相对顺序。",
+  "original_csv_used": false,
+  "scheme": "low_resource_dev_50_stratified_nested_seed42",
+  "low_resource_dev": {
+    "dev_size": 50,
+    "source_dev_size": 120,
+    "source_valid_csv_sha256": "19be4ba450cdaa734701e4501b2765deb0d5c802499713c6adff96f55acda58d",
+    "sampling_method": "nested_stratified",
+    "seed": 42,
+    "nested_budgets": [
+      50,
+      100
+    ],
+    "preserve_relative_order": true
+  }
+}

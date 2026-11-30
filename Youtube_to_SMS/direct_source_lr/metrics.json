@@ -1,0 +1,116 @@
+{
+  "simple_vote": {
+    "source_model": "benchmark/YouTube/versions/v5/simple_vote/tfidf_lr_results/model.joblib",
+    "valid": {
+      "n_samples": 500,
+      "accuracy": 0.722,
+      "ham": {
+        "support": 436,
+        "precision": 0.9406528189910979,
+        "recall": 0.7270642201834863,
+        "f1": 0.8201811125485123
+      },
+      "spam": {
+        "support": 64,
+        "precision": 0.26993865030674846,
+        "recall": 0.6875,
+        "f1": 0.3876651982378855
+      },
+      "macro_f1": 0.603923155393199,
+      "confusion_matrix": [
+        [
+          317,
+          119
+        ],
+        [
+          20,
+          44
+        ]
+      ]
+    },
+    "test": {
+      "n_samples": 500,
+      "accuracy": 0.668,
+      "ham": {
+        "support": 433,
+        "precision": 0.9158878504672897,
+        "recall": 0.6789838337182448,
+        "f1": 0.7798408488063661
+      },
+      "spam": {
+        "support": 67,
+        "precision": 0.22346368715083798,
+        "recall": 0.5970149253731343,
+        "f1": 0.3252032520325203
+      },
+      "macro_f1": 0.5525220504194432,
+      "confusion_matrix": [
+        [
+          294,
+          139
+        ],
+        [
+          27,
+          40
+        ]
+      ]
+    }
+  },
+  "Snorkel": {
+    "source_model": "benchmark/YouTube/versions/v5/Snorkel/tfidf_lr_results/model.joblib",
+    "valid": {
+      "n_samples": 500,
+      "accuracy": 0.692,
+      "ham": {
+        "support": 436,
+        "precision": 0.940625,
+        "recall": 0.6903669724770642,
+        "f1": 0.7962962962962963
+      },
+      "spam": {
+        "support": 64,
+        "precision": 0.25,
+        "recall": 0.703125,
+        "f1": 0.36885245901639346
+      },
+      "macro_f1": 0.5825743776563449,
+      "confusion_matrix": [
+        [
+          301,
+          135
+        ],
+        [
+          19,
+          45
+        ]
+      ]
+    },
+    "test": {
+      "n_samples": 500,
+      "accuracy": 0.672,
+      "ham": {
+        "support": 433,
+        "precision": 0.926984126984127,
+        "recall": 0.674364896073903,
+        "f1": 0.7807486631016043
+      },
+      "spam": {
+        "support": 67,
+        "precision": 0.23783783783783785,
+        "recall": 0.6567164179104478,
+        "f1": 0.3492063492063492
+      },
+      "macro_f1": 0.5649775061539768,
+      "confusion_matrix": [
+        [
+          292,
+          141
+        ],
+        [
+          23,
+          44
+        ]
+      ]
+    }
+  }
+}

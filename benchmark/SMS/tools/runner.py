@@ -18,18 +18,22 @@ if __package__:
     from .evaluate import evaluate
     from .impact import AGGREGATORS, IMPACT_FILES
     from .label_model import estimate_class_balance, predict_labels, snorkel_aggregate
+    from .records import write_test_report
     from .simple_vote import simple_vote
+    from .task import CLASS_NAMES, CLASS_TITLES
 else:
     from data import load_data
     from evaluate import evaluate
     from impact import AGGREGATORS, IMPACT_FILES
     from label_model import estimate_class_balance, predict_labels, snorkel_aggregate
+    from records import write_test_report
     from simple_vote import simple_vote
+    from task import CLASS_NAMES, CLASS_TITLES
 
 
 LABELS = {-1: "abstain", 0: "ham", 1: "spam"}
 SHARED_FILES = ("lf_votes.csv", "lf_quality.csv")
-RESULT_FILES = ("metrics.json", "metrics.csv", "report.md", "weak_labels.csv", "snorkel_model.pkl", *IMPACT_FILES)
+RESULT_FILES = ("metrics.json", "report.md", "weak_labels.csv", "snorkel_model.pkl", *IMPACT_FILES)
 
 
 class LFValidationError(ValueError):
@@ -105,18 +109,16 @@ def lf_quality(lf_names, gold, L_valid, L_train):
     return quality
 
 
-def metric_rows(metrics):
-    full, covered = metrics["all_samples"], metrics["covered_only"]
-    rows = [
-        ["LF 覆盖率", percent(metrics["lf_coverage"]), "—"],
-        ["输出覆盖率", percent(metrics["coverage"]), "—"],
-        ["准确率", percent(full["accuracy"]), percent(covered["accuracy"])],
-    ]
-    for label, name in [("ham", "正常短信"), ("spam", "垃圾短信")]:
-        for key, title in [("precision", "Precision"), ("recall", "Recall"), ("f1", "F1")]:
-            rows.append([f"{name} {title}", percent(full[label][key]), percent(covered[label][key])])
-    rows.append(["Macro-F1", percent(full["macro_f1"]), percent(covered["macro_f1"])])
-    return rows
+def _class_metrics_table(metrics):
+    lines = ["## 分类指标", "",
+             "| 类别及指标 | 验证集全量 | 验证集已覆盖 | 测试集全量 | 测试集已覆盖 |",
+             "| --- | ---: | ---: | ---: | ---: |"]
+    for label, title in zip(CLASS_NAMES, CLASS_TITLES):
+        for key, name in (("precision", "Precision"), ("recall", "Recall"), ("f1", "F1")):
+            values = [percent(metrics[split][group][label][key])
+                      for split in ("valid", "test") for group in ("all_samples", "covered_only")]
+            lines.append(f"| {title} {name} | " + " | ".join(values) + " |")
+    return lines
 
 
 def summarize_metrics(metrics):
@@ -164,13 +166,12 @@ def render_report(metrics):
         ("全量 Macro-F1", lambda s: score(s, "all_samples", "macro_f1")),
         ("已覆盖准确率", lambda s: score(s, "covered_only", "accuracy")),
         ("已覆盖 Macro-F1", lambda s: score(s, "covered_only", "macro_f1")),
-        ("ham F1", lambda s: percent(s["all_samples"]["ham"]["f1"]) if "all_samples" in s else "—"),
-        ("spam F1", lambda s: percent(s["all_samples"]["spam"]["f1"]) if "all_samples" in s else "—"),
         ("LF 冲突率", lambda s: percent(s["conflict_rate"])),
     ]
     for title, value in rows:
         lines.append("| " + " | ".join([title, *(str(value(metrics[split])) for split in ("train", "valid", "test"))]) + " |")
-    lines.extend(["", "[指标明细](metrics.csv) · [LF 投票](../results/lf_votes.csv) · [LF 质量](../results/lf_quality.csv)", ""])
+    lines.extend(["", *_class_metrics_table(metrics), "",
+                  "[LF 投票](../results/lf_votes.csv) · [LF 质量](../results/lf_quality.csv)", ""])
     return "\n".join(lines)
 
 
@@ -208,22 +209,8 @@ def save_results(output, metrics, splits, predictions, probabilities):
             for row, label, probability in zip(rows, predictions[split], probabilities[split]):
                 writer.writerow([split, row["id"], row["text"], LABELS[label], f"{probability[0]:.6f}", f"{probability[1]:.6f}"])
 
-    with (output / "metrics.csv").open("w", encoding="utf-8-sig", newline="") as stream:
-        writer = csv.writer(stream)
-        writer.writerow(["数据集", "指标", "全量（含弃权）", "已覆盖样本"])
-        for split, name in [("valid", "验证集（开发反馈）"), ("test", "独立测试集")]:
-            values = metrics[split]
-            rows = metric_rows(values)
-            writer.writerows([name, *row] for row in rows)
-        values = metrics["train"]
-        train_rows = [
-            ["样本数", str(values["n_samples"])],
-            ["LF 覆盖率", percent(values["lf_coverage"])],
-            ["输出覆盖率", percent(values["coverage"])],
-            ["LF 冲突率", percent(values["conflict_rate"])],
-        ]
-        writer.writerows(["训练集", title, value, "—"] for title, value in train_rows)
     (output / "report.md").write_text(render_report(metrics), encoding="utf-8")
+    (output / "metrics.csv").unlink(missing_ok=True)
 
 
 def save_aggregator(folder, version_name, aggregator, lf_names, splits, matrices, predictions, probabilities,
@@ -308,6 +295,7 @@ def run_version(folder, version_name):
                                    predictions, probabilities, model_info, quality, model),
         "simple_vote": save_simple_vote(folder, version_name, lf_names, splits, matrices, quality),
     }
+    write_test_report(folder)
     return {**results["Snorkel"], "aggregators": results}
 
 

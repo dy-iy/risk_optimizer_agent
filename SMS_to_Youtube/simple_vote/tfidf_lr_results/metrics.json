@@ -1,0 +1,188 @@
+{
+  "status": "ok",
+  "source": "benchmark/SMS/versions/v5/lfs.py",
+  "target": "YouTube",
+  "aggregator": "simple_vote",
+  "model": "tfidf_logistic_regression",
+  "train": {
+    "total": 1686,
+    "used": 843,
+    "abstained_removed": 843,
+    "ham": 828,
+    "spam": 15
+  },
+  "config": {
+    "sklearn_version": "1.7.2",
+    "vectorizer": {
+      "analyzer": "word",
+      "ngram_range": [
+        1,
+        2
+      ],
+      "max_features": 100000,
+      "sublinear_tf": true,
+      "vocabulary_size": 11037
+    },
+    "logistic_regression_valid_tuned": {
+      "C": 0.1,
+      "solver": "liblinear",
+      "max_iter": 2000,
+      "random_state": 42,
+      "selection": "target valid spam F1 (benchmark-aligned)"
+    },
+    "logistic_regression_fixed_c1": {
+      "C": 1.0,
+      "solver": "liblinear",
+      "max_iter": 2000,
+      "random_state": 42,
+      "selection": "fixed C=1.0 (strict zero target gold labels)"
+    },
+    "upstream": {
+      "library": "simple_vote",
+      "class_balance_source": "not_used"
+    }
+  },
+  "tuning": [
+    {
+      "C": 0.1,
+      "valid_spam_f1": 0.0,
+      "valid_macro_f1": 0.34782608695652173,
+      "valid_accuracy": 0.5333333333333333,
+      "test_spam_f1": 0.0,
+      "test_macro_f1": 0.34554973821989526,
+      "test_accuracy": 0.528
+    },
+    {
+      "C": 1.0,
+      "valid_spam_f1": 0.0,
+      "valid_macro_f1": 0.34782608695652173,
+      "valid_accuracy": 0.5333333333333333,
+      "test_spam_f1": 0.0,
+      "test_macro_f1": 0.34554973821989526,
+      "test_accuracy": 0.528
+    },
+    {
+      "C": 10.0,
+      "valid_spam_f1": 0.0,
+      "valid_macro_f1": 0.34782608695652173,
+      "valid_accuracy": 0.5333333333333333,
+      "test_spam_f1": 0.0,
+      "test_macro_f1": 0.34554973821989526,
+      "test_accuracy": 0.528
+    }
+  ],
+  "valid_tuned": {
+    "C": 0.1,
+    "valid": {
+      "n_samples": 120,
+      "accuracy": 0.5333333333333333,
+      "ham": {
+        "support": 64,
+        "precision": 0.5333333333333333,
+        "recall": 1.0,
+        "f1": 0.6956521739130435
+      },
+      "spam": {
+        "support": 56,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "macro_f1": 0.34782608695652173,
+      "confusion_matrix": [
+        [
+          64,
+          0
+        ],
+        [
+          56,
+          0
+        ]
+      ]
+    },
+    "test": {
+      "n_samples": 250,
+      "accuracy": 0.528,
+      "ham": {
+        "support": 132,
+        "precision": 0.528,
+        "recall": 1.0,
+        "f1": 0.6910994764397905
+      },
+      "spam": {
+        "support": 118,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "macro_f1": 0.34554973821989526,
+      "confusion_matrix": [
+        [
+          132,
+          0
+        ],
+        [
+          118,
+          0
+        ]
+      ]
+    }
+  },
+  "fixed_c1": {
+    "C": 1.0,
+    "valid": {
+      "n_samples": 120,
+      "accuracy": 0.5333333333333333,
+      "ham": {
+        "support": 64,
+        "precision": 0.5333333333333333,
+        "recall": 1.0,
+        "f1": 0.6956521739130435
+      },
+      "spam": {
+        "support": 56,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "macro_f1": 0.34782608695652173,
+      "confusion_matrix": [
+        [
+          64,
+          0
+        ],
+        [
+          56,
+          0
+        ]
+      ]
+    },
+    "test": {
+      "n_samples": 250,
+      "accuracy": 0.528,
+      "ham": {
+        "support": 132,
+        "precision": 0.528,
+        "recall": 1.0,
+        "f1": 0.6910994764397905
+      },
+      "spam": {
+        "support": 118,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "macro_f1": 0.34554973821989526,
+      "confusion_matrix": [
+        [
+          132,
+          0
+        ],
+        [
+          118,
+          0
+        ]
+      ]
+    }
+  }
+}

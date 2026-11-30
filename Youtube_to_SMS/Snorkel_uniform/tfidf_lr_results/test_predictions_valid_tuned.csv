@@ -1,0 +1,501 @@
+﻿split,id,gold_label,predicted_label,prob_ham,prob_spam,text
+test,sms_test_0,ham,ham,0.857889,0.142111,"no, its true..k,do u knw dis no. &lt;#&gt; ?"
+test,sms_test_1,ham,ham,0.915369,0.084631,yes i thought so. thanks.
+test,sms_test_2,ham,ham,0.870199,0.129801,aiya we discuss later lar... pick ?_ up at 4 is it?
+test,sms_test_3,spam,spam,0.072633,0.927367,8007 free for 1st week! no1 nokia tone 4 ur mob every week just txt nokia to 8007 get txting and tell ur mates www.getzed.co.uk pobox 36504 w4 5wq norm 150p/tone 16+
+test,sms_test_4,ham,ham,0.886630,0.113370,and of course you should make a stink!
+test,sms_test_5,ham,ham,0.967496,0.032504,but pls dont play in others life.
+test,sms_test_6,ham,ham,0.939998,0.060002,oic cos me n my sis got no lunch today my dad went out... so dunno whether 2 eat in sch or wat...
+test,sms_test_7,ham,ham,0.890677,0.109323,you sure your neighbors didnt pick it up
+test,sms_test_8,ham,ham,0.937491,0.062509,"i feel like a dick because i keep sleeping through your texts and facebook messages. sup, you in town?"
+test,sms_test_9,ham,ham,0.950224,0.049776,ok but knackered. just came home and went to sleep! not good at this full time work lark.
+test,sms_test_10,ham,ham,0.964011,0.035989,of cos can lar i'm not so ba dao ok... 1 pm lor... y u never ask where we go ah... i said u would ask on fri but he said u will ask today...
+test,sms_test_11,ham,ham,0.875427,0.124573,wat r u doing now?
+test,sms_test_12,spam,ham,0.572588,0.427412,urgent! we are trying to contact you. last weekends draw shows that you have won a ??900 prize guaranteed. call 09061701851. claim code k61. valid 12hours only
+test,sms_test_13,ham,ham,0.931025,0.068975,fine am simply sitting.
+test,sms_test_14,spam,ham,0.700529,0.299471,"hi babe its jordan, how r u? im home from abroad and lonely, text me back if u wanna chat xxsp visionsms.com text stop to stopcost 150p 08712400603"
+test,sms_test_15,ham,ham,0.867745,0.132255,its sarcasm.. .nt scarcasim
+test,sms_test_16,ham,ham,0.830162,0.169838,"rose for red,red for blood,blood for heart,heart for u. but u for me.... send tis to all ur friends.. including me.. if u like me.. if u get back, 1-u r poor in relation! 2-u need some 1 to support 3-u r frnd 2 many 4-some1 luvs u 5+- some1 is praying god to marry u.:-) try it...."
+test,sms_test_17,ham,ham,0.890297,0.109703,"4 tacos + 1 rajas burrito, right?"
+test,sms_test_18,ham,ham,0.815613,0.184387,ok then i will come to ur home after half an hour
+test,sms_test_19,ham,ham,0.909327,0.090673,"today is sorry day.! if ever i was angry with you, if ever i misbehaved or hurt you? plz plz just slap urself bcoz, its ur fault, i'm basically good"
+test,sms_test_20,ham,ham,0.879698,0.120302,lovely smell on this bus and it ain't tobacco...
+test,sms_test_21,spam,spam,0.127785,0.872215,please call our customer service representative on freephone 0808 145 4742 between 9am-11pm as you have won a guaranteed ??1000 cash or ??5000 prize!
+test,sms_test_22,ham,ham,0.870675,0.129325,i need... coz i never go before
+test,sms_test_23,ham,ham,0.971901,0.028099,"love isn't a decision, it's a feeling. if we could decide who to love, then, life would be much simpler, but then less magical"
+test,sms_test_24,ham,ham,0.901365,0.098635,"night sweet, sleep well! i've just been to see the exorcism of emily rose and may never sleep again! hugs and snogs!"
+test,sms_test_25,ham,ham,0.883093,0.116907,k... must book a not huh? so going for yoga basic on sunday?
+test,sms_test_26,ham,ham,0.746622,0.253378,i'm at home n ready...
+test,sms_test_27,ham,ham,0.954244,0.045756,where is that one day training:-)
+test,sms_test_28,ham,ham,0.877171,0.122829,oh is it? send me the address
+test,sms_test_29,ham,ham,0.867311,0.132689,i'm coming home 4 dinner.
+test,sms_test_30,ham,ham,0.901931,0.098069,"alright, see you in a bit"
+test,sms_test_31,ham,ham,0.887949,0.112051,", how's things? just a quick question."
+test,sms_test_32,ham,ham,0.880336,0.119664,"\hey babe! far 2 spun-out 2 spk at da mo... dead 2 da wrld. been sleeping on da sofa all day  tx 4 fonin hon  call 2mwen im bk frmcloud 9! j x\"""""
+test,sms_test_33,ham,ham,0.838391,0.161609,"the gas station is like a block away from my house, you'll drive right by it since armenia ends at swann and you have to take howard"
+test,sms_test_34,ham,ham,0.901157,0.098843,when/where do i pick you up
+test,sms_test_35,ham,ham,0.976603,0.023397,you'd like that wouldn't you? jerk!
+test,sms_test_36,ham,ham,0.886188,0.113812,we have pizza if u want
+test,sms_test_37,spam,spam,0.373348,0.626652,a ??400 xmas reward is waiting for you! our computer has randomly picked you from our loyal mobile customers to receive a ??400 reward. just call 09066380611
+test,sms_test_38,ham,ham,0.929659,0.070341,aathi..where are you dear..
+test,sms_test_39,ham,ham,0.862479,0.137521,going thru a very different feeling.wavering decisions and coping up with the same is the same individual.time will heal everything i believe.
+test,sms_test_40,ham,ham,0.779749,0.220251,all e best 4 ur exam later.
+test,sms_test_41,ham,ham,0.839859,0.160141,"don't worry, * is easy once have ingredients!"
+test,sms_test_42,ham,ham,0.911737,0.088263,just finished eating. got u a plate. not leftovers this time.
+test,sms_test_43,ham,ham,0.822547,0.177453,i will take care of financial problem.i will help:)
+test,sms_test_44,ham,ham,0.823373,0.176627,do you want bold 2 or bb torch
+test,sms_test_45,ham,ham,0.881417,0.118583,no no:)this is kallis home ground.amla home town is durban:)
+test,sms_test_46,ham,ham,0.893768,0.106232,hello hun how ru? its here by the way. im good. been on 2 dates with that guy i met in walkabout so far. we have to meet up soon. hows everyone else?
+test,sms_test_47,ham,ham,0.899478,0.100522,tell her i said eat shit.
+test,sms_test_48,spam,spam,0.252069,0.747931,25p 4 alfie moon's children in need song on ur mob. tell ur m8s. txt tone charity to 8007 for nokias or poly charity for polys: zed 08701417012 profit 2 charity.
+test,sms_test_49,spam,spam,0.328322,0.671678,"urgent! please call 09066612661 from your landline, your complimentary 4* lux costa del sol holiday or ??1000 cash await collection. ppm 150 sae t&cs james 28, eh74rr"
+test,sms_test_50,ham,ham,0.832664,0.167336,"k give me a sec, breaking a  &lt;#&gt;  at cstore"
+test,sms_test_51,ham,ham,0.783176,0.216824,they r giving a second chance to rahul dengra.
+test,sms_test_52,ham,ham,0.912499,0.087501,"forgot it takes me 3 years to shower, sorry. where you at/your phone dead yet?"
+test,sms_test_53,ham,ham,0.871624,0.128376,was gr8 to see that message. so when r u leaving? congrats dear. what school and wat r ur plans.
+test,sms_test_54,ham,ham,0.940731,0.059269,oops i was in the shower when u called. hey a parking garage collapsed at university hospital. see i'm not crazy. stuff like that does happen.
+test,sms_test_55,spam,ham,0.604480,0.395520,we tried to contact you re your reply to our offer of a video handset? 750 anytime networks mins? unlimited text? camcorder? reply or call 08000930705 now
+test,sms_test_56,ham,ham,0.894106,0.105894,yes :)it completely in out of form:)clark also utter waste.
+test,sms_test_57,ham,ham,0.957555,0.042445,what you did in  leave.
+test,sms_test_58,ham,ham,0.900656,0.099344,so do you have samus shoulders yet
+test,sms_test_59,spam,spam,0.240738,0.759262,"freemsg: claim ur 250 sms messages-text ok to 84025 now!use web2mobile 2 ur mates etc. join txt250.com for 1.50p/wk. t&c box139, la32wu. 16 . remove txtx or stop"
+test,sms_test_60,spam,spam,0.220422,0.779578,u have won a nokia 6230 plus a free digital camera. this is what u get when u win our free auction. to take part send nokia to 83383 now. pobox114/14tcr/w1 16
+test,sms_test_61,ham,ham,0.915103,0.084897,this pen thing is beyond a joke. wont a biro do? don't do a masters as can't do this ever again!
+test,sms_test_62,ham,ham,0.876103,0.123897,i know a few people i can hit up and fuck to the yes
+test,sms_test_63,ham,ham,0.872292,0.127708,olol i printed out a forum post by a guy with the exact same  prob which was fixed with a gpu replacement. hopefully they dont ignore that.
+test,sms_test_64,ham,ham,0.912935,0.087065,hi:)did you asked to waheeda fathima about leave?
+test,sms_test_65,ham,ham,0.834045,0.165955,u still going to the mall?
+test,sms_test_66,ham,ham,0.755791,0.244209,"some friends want me to drive em someplace, probably take a while"
+test,sms_test_67,spam,ham,0.629305,0.370695,do you want 750 anytime any network mins 150 text and a new video phone for only five pounds per week call 08002888812 or reply for delivery tomorrow
+test,sms_test_68,ham,ham,0.927560,0.072440,"so many people seems to be special at first sight, but only very few will remain special to you till your last sight.. maintain them till life ends.. take cr da"
+test,sms_test_69,ham,ham,0.874756,0.125244,i pocked you up there before
+test,sms_test_70,ham,ham,0.937281,0.062719,keep my payasam there if rinu brings
+test,sms_test_71,ham,ham,0.879949,0.120051,"not much, just some textin'. how bout you?"
+test,sms_test_72,ham,ham,0.882240,0.117760,"it's that time of the week again, ryan"
+test,sms_test_73,ham,ham,0.921121,0.078879,anyway i'm going shopping on my own now. cos my sis not done yet. dun disturb u liao.
+test,sms_test_74,ham,ham,0.873391,0.126609,goin to workout lor... muz lose e fats...
+test,sms_test_75,ham,ham,0.940848,0.059152,but am going to college pa. what to do. are else ill come there it self. pa.
+test,sms_test_76,ham,ham,0.801277,0.198723,"\hi darlin i cantdo anythingtomorrow as myparents aretaking me outfor a meal. when are u free? katexxx\"""""
+test,sms_test_77,ham,ham,0.919106,0.080894,i'm awake oh. what's up.
+test,sms_test_78,ham,ham,0.928226,0.071774,i will spoil you in bed as well :)
+test,sms_test_79,ham,ham,0.893794,0.106206,"house-maid is the murderer, coz the man was murdered on  &lt;#&gt; th january.. as public holiday all govt.instituitions are closed,including post office.."
+test,sms_test_80,ham,ham,0.729969,0.270031,how's ur paper?
+test,sms_test_81,ham,ham,0.740742,0.259258,i donno its in your genes or something
+test,sms_test_82,ham,ham,0.797452,0.202548,k i'll take care of it
+test,sms_test_83,ham,ham,0.825390,0.174610,"(i should add that i don't really care and if you can't i can at least get this dude to fuck off but hey, your money if you want it)"
+test,sms_test_84,ham,ham,0.794058,0.205942,"sorry, i'll call later"
+test,sms_test_85,ham,ham,0.825990,0.174010,"ya tel, wats ur problem.."
+test,sms_test_86,ham,ham,0.840403,0.159597,says the  &lt;#&gt;  year old with a man and money. i'm down to my last  &lt;#&gt; . still waiting for that check.
+test,sms_test_87,spam,ham,0.575960,0.424040,private! your 2003 account statement for shows 800 un-redeemed s.i.m. points. call 08718738001 identifier code: 49557 expires 26/11/04
+test,sms_test_88,ham,ham,0.887615,0.112385,"uncle g, just checking up on you. do have a rewarding month"
+test,sms_test_89,spam,ham,0.759779,0.240221,text banneduk to 89555 to see! cost 150p textoperator g696ga 18+ xxx
+test,sms_test_90,ham,ham,0.933835,0.066165,but i'm really really broke oh. no amount is too small even  &lt;#&gt;
+test,sms_test_91,ham,ham,0.942914,0.057086,so when do you wanna gym?
+test,sms_test_92,ham,ham,0.822261,0.177739,so u wan 2 come for our dinner tonight a not?
+test,sms_test_93,ham,ham,0.943484,0.056516,haha... can... but i'm having dinner with my cousin...
+test,sms_test_94,ham,ham,0.896880,0.103120,"nimbomsons. yep phone knows that one. obviously, cos thats a real word"
+test,sms_test_95,ham,ham,0.719899,0.280101,i am waiting for your call sir.
+test,sms_test_96,ham,ham,0.864786,0.135214,they are just making it easy to pay back. i have  &lt;#&gt; yrs to say but i can pay back earlier. you get?
+test,sms_test_97,ham,ham,0.922726,0.077274,i'm good. have you registered to vote?
+test,sms_test_98,ham,ham,0.796426,0.203574,wat's da model num of ur phone?
+test,sms_test_99,ham,ham,0.871857,0.128143,jus finish bathing...
+test,sms_test_100,ham,ham,0.945961,0.054039,"as usual..iam fine, happy &amp; doing well..:)"
+test,sms_test_101,ham,ham,0.886664,0.113336,glad it went well :) come over at 11 then we'll have plenty of time before claire goes to work.
+test,sms_test_102,ham,ham,0.943927,0.056073,but i'm surprised she still can guess right lor...
+test,sms_test_103,ham,ham,0.825417,0.174583,yar lor... keep raining non stop... or u wan 2 go elsewhere?
+test,sms_test_104,ham,ham,0.932098,0.067902,k:)k.are you in college?
+test,sms_test_105,ham,ham,0.877563,0.122437,k.then any other special?
+test,sms_test_106,ham,ham,0.945008,0.054992,"yup. anything lor, if u dun wan it's ok..."
+test,sms_test_107,ham,ham,0.926996,0.073004,"i know you are thinkin malaria. but relax, children cant handle malaria. she would have been worse and its gastroenteritis. if she takes enough to replace her loss her temp will reduce. and if you give her malaria meds now she will just vomit. its a self limiting illness she has which means in a few days it will completely stop"
+test,sms_test_108,ham,ham,0.938986,0.061014,you available now? i'm like right around hillsborough &amp;  &lt;#&gt; th
+test,sms_test_109,ham,ham,0.932219,0.067781,"yes obviously, but you are the eggs-pert and the potato head??_ speak soon!"
+test,sms_test_110,ham,ham,0.967600,0.032400,i wish that i was with you. holding you tightly. making you see how important you are. how much you mean to me ... how much i need you ... in my life ...
+test,sms_test_111,ham,ham,0.849189,0.150811,how? izzit still raining?
+test,sms_test_112,ham,ham,0.917666,0.082334,"a boy was late 2 home. his father: \power of frndship\"""""
+test,sms_test_113,ham,ham,0.859299,0.140701,i jokin oni lar.. ?? busy then i wun disturb ?_.
+test,sms_test_114,ham,ham,0.721217,0.278783,"hmmm.. thk sure got time to hop ard... ya, can go 4 free abt... muz call u to discuss liao..."
+test,sms_test_115,ham,ham,0.873786,0.126214,i am back. bit long cos of accident on a30. had to divert via wadebridge.i had a brilliant weekend thanks. speak soon. lots of love
+test,sms_test_116,ham,ham,0.895316,0.104684,uncle abbey! happy new year. abiola
+test,sms_test_117,ham,ham,0.861893,0.138107,"haha awesome, i've been to 4u a couple times. who all's coming?"
+test,sms_test_118,ham,ham,0.833238,0.166762,"i need an 8th but i'm off campus atm, could i pick up in an hour or two?"
+test,sms_test_119,ham,ham,0.884627,0.115373,err... cud do. i'm going to  at 8pm. i haven't got a way to contact him until then.
+test,sms_test_120,spam,ham,0.637913,0.362087,"someone u know has asked our dating service 2 contact you! cant guess who? call 09058097189 now all will be revealed. pobox 6, ls15hb 150p"
+test,sms_test_121,ham,ham,0.907073,0.092927,ok . . now i am in bus. . if i come soon i will come otherwise tomorrow
+test,sms_test_122,ham,ham,0.902459,0.097541,dont make ne plans for nxt wknd coz she wants us to come down then ok
+test,sms_test_123,ham,ham,0.857219,0.142781,you lifted my hopes with the offer of money. i am in need. especially when the end of the month approaches and it hurts my studying. anyways have a gr8 weekend
+test,sms_test_124,ham,ham,0.934620,0.065380,oh k.k..where did you take test?
+test,sms_test_125,ham,ham,0.941607,0.058393,"every king was once a crying baby and every great building was once a map.. not imprtant where u r today, but where u wil reach tomorw. gud ni8"
+test,sms_test_126,ham,ham,0.917509,0.082491,miles and smiles r made frm same letters but do u know d difference..? smile on ur face keeps me happy even though i am miles away from u.. :-)keep smiling.. good nyt
+test,sms_test_127,ham,ham,0.910950,0.089050,i'm leaving my house now.
+test,sms_test_128,ham,ham,0.940397,0.059603,my supervisor find 4 me one lor i thk his students. i havent ask her yet. tell u aft i ask her.
+test,sms_test_129,ham,ham,0.871191,0.128809,"aiyo... u always c our ex one... i dunno abt mei, she haven reply... first time u reply so fast... y so lucky not workin huh, got bao by ur sugardad ah...gee.."
+test,sms_test_130,ham,ham,0.932681,0.067319,will you come online today night
+test,sms_test_131,ham,spam,0.478155,0.521845,take some small dose tablet for fever
+test,sms_test_132,ham,ham,0.835516,0.164484,?? collecting ur laptop then going to configure da settings izzit?
+test,sms_test_133,spam,spam,0.034622,0.965378,"free entry to the gr8prizes wkly comp 4 a chance to win the latest nokia 8800, psp or ??250 cash every wk.txt great to 80878 http//www.gr8prizes.com 08715705022"
+test,sms_test_134,ham,ham,0.798943,0.201057,if we win its really no 1 side for long time.
+test,sms_test_135,spam,ham,0.605144,0.394856,"england v macedonia - dont miss the goals/team news. txt ur national team to 87077 eg england to 87077 try:wales, scotland 4txt/??1.20 poboxox36504w45wq 16+"
+test,sms_test_136,ham,ham,0.884258,0.115742,no need lar i go engin? cos my sis at arts today...
+test,sms_test_137,ham,ham,0.874820,0.125180,got it. seventeen pounds for seven hundred ml ??? hope ok.
+test,sms_test_138,ham,ham,0.694981,0.305019,i'm at home. please call
+test,sms_test_139,spam,spam,0.178945,0.821055,call from 08702490080 - tells u 2 call 09066358152 to claim ??5000 prize. u have 2 enter all ur mobile & personal details @ the prompts. careful!
+test,sms_test_140,spam,ham,0.842500,0.157500,for sale - arsenal dartboard. good condition but no doubles or trebles!
+test,sms_test_141,ham,ham,0.859559,0.140441,u can call me now...
+test,sms_test_142,ham,ham,0.894597,0.105403,hi. || do u want | to join me with sts later? || meeting them at five. || call u after class.
+test,sms_test_143,ham,ham,0.901460,0.098540,yup ok...
+test,sms_test_144,ham,ham,0.886565,0.113435,"den only weekdays got special price... haiz... cant eat liao... cut nails oso muz wait until i finish drivin wat, lunch still muz eat wat..."
+test,sms_test_145,ham,ham,0.816081,0.183919,i got a call from a landline number. . . i am asked to come to anna nagar . . . i will go in the afternoon
+test,sms_test_146,ham,ham,0.968341,0.031659,"so you think i should actually talk to him? not call his boss in the morning? i went to this place last year and he told me where i could go and get my car fixed cheaper. he kept telling me today how much he hoped i would come back in, how he always regretted not getting my number, etc."
+test,sms_test_147,ham,ham,0.911940,0.088060,when ?_ login dat time... dad fetching ?_ home now?
+test,sms_test_148,ham,ham,0.863642,0.136358,somewhere out there beneath the pale moon light someone think in of u some where out there where dreams come true... goodnite &amp; sweet dreams
+test,sms_test_149,ham,ham,0.826301,0.173699,ok anyway no need to change with what you said
+test,sms_test_150,ham,ham,0.791360,0.208640,my slave! i want you to take 2 or 3 pictures of yourself today in bright light on your cell phone! bright light!
+test,sms_test_151,ham,ham,0.922089,0.077911,i am in your office na.
+test,sms_test_152,ham,ham,0.930286,0.069714,hey i'm bored... so i'm thinking of u... so wat r u doing?
+test,sms_test_153,ham,ham,0.566435,0.433565,aight do you still want to get money
+test,sms_test_154,ham,ham,0.875165,0.124835,o ic lol. should play 9 doors sometime yo
+test,sms_test_155,ham,ham,0.728155,0.271845,hi dear call me its urgnt. i don't know whats your problem. you don't want to work or if you have any other problem at least tell me. wating for your reply.
+test,sms_test_156,ham,ham,0.919612,0.080388,sounds great! are you home now?
+test,sms_test_157,ham,ham,0.842644,0.157356,just got up. have to be out of the room very soon. ??_. i hadn't put the clocks back til at 8 i shouted at everyone to get up and then realised it was 7. wahay. another hour in bed.
+test,sms_test_158,ham,ham,0.880660,0.119340,"excellent, i'll see what riley's plans are"
+test,sms_test_159,spam,spam,0.060935,0.939065,free for 1st week! no1 nokia tone 4 ur mobile every week just txt nokia to 8077 get txting and tell ur mates. www.getzed.co.uk pobox 36504 w45wq 16+ norm150p/tone
+test,sms_test_160,ham,ham,0.913811,0.086189,how much would it cost to hire a hitman
+test,sms_test_161,ham,ham,0.921159,0.078841,u don't know how stubborn i am. i didn't even want to go to the hospital. i kept telling mark i'm not a weak sucker. hospitals are for weak suckers.
+test,sms_test_162,ham,ham,0.950185,0.049815,but you were together so you should be thinkin about him
+test,sms_test_163,ham,ham,0.890390,0.109610,i'm not coming home 4 dinner.
+test,sms_test_164,ham,ham,0.837424,0.162576,"please protect yourself from e-threats. sib never asks for sensitive information like passwords,atm/sms pin thru email. never share your password with anybody."
+test,sms_test_165,ham,ham,0.880581,0.119419,i'm done...
+test,sms_test_166,ham,ham,0.937977,0.062023,no de.am seeing in online shop so that i asked.
+test,sms_test_167,ham,ham,0.940380,0.059620,hi babe u r most likely to be in bed but im so sorry about tonight! i really wanna see u tomorrow so call me at 9. love me xxx
+test,sms_test_168,spam,ham,0.898987,0.101013,"mila, age23, blonde, new in uk. i look sex with uk guys. if u like fun with me. text mtalk to 69866.18 . 30pp/txt 1st 5free. ??1.50 increments. help08718728876"
+test,sms_test_169,ham,ham,0.819887,0.180113,i am on the way to ur home
+test,sms_test_170,spam,spam,0.133611,0.866389,collect your valentine's weekend to paris inc flight & hotel + ??200 prize guaranteed! text: paris to no: 69101. www.rtf.sphosting.com
+test,sms_test_171,ham,ham,0.926475,0.073525,hey loverboy! i love you !! i had to tell ... i look at your picture and ache to feel you between my legs ... fuck i want you ... i need you ... i crave you .
+test,sms_test_172,ham,ham,0.863106,0.136894,you will be in the place of that man
+test,sms_test_173,ham,ham,0.860180,0.139820,\er
+test,sms_test_174,ham,ham,0.874738,0.125262,i'm not sure if its still available though
+test,sms_test_175,ham,ham,0.924875,0.075125,k come to nordstrom when you're done
+test,sms_test_176,spam,ham,0.799691,0.200309,santa calling! would your little ones like a call from santa xmas eve? call 09058094583 to book your time.
+test,sms_test_177,ham,ham,0.915836,0.084164,what today-sunday..sunday is holiday..so no work..
+test,sms_test_178,ham,ham,0.910266,0.089734,hey so whats the plan this sat?
+test,sms_test_179,spam,ham,0.612169,0.387831,"sms. ac blind date 4u!: rodds1 is 21/m from aberdeen, united kingdom. check him out http://img. sms. ac/w/icmb3cktz8r7!-4 no blind dates send hide"
+test,sms_test_180,spam,ham,0.537219,0.462781,"congrats! 2 mobile 3g videophones r yours. call 09061744553 now! videochat wid ur mates, play java games, dload polyh music, noline rentl. bx420. ip4. 5we. 150pm"
+test,sms_test_181,ham,ham,0.914060,0.085940,don't make life too stressfull.. always find time to laugh.. it may not add years to your life! but surely adds more life to ur years!! gud ni8..swt dreams..
+test,sms_test_182,spam,ham,0.516379,0.483621,22 days to kick off! for euro2004 u will be kept up to date with the latest news and results daily. to be removed send get txt stop to 83222
+test,sms_test_183,ham,ham,0.823071,0.176929,"sorry,in meeting i'll call later"
+test,sms_test_184,ham,ham,0.826543,0.173457,are u coming to the funeral home
+test,sms_test_185,ham,ham,0.866859,0.133141,y ?_ wan to go there? c doctor?
+test,sms_test_186,ham,ham,0.829241,0.170759,"actually, my mobile is full of msg. and i m doing a work online, where i need to send them  &lt;#&gt;  sent msg i wil explain u later."
+test,sms_test_187,spam,spam,0.222232,0.777768,"for your chance to win a free bluetooth headset then simply reply back with \adp\"""""
+test,sms_test_188,ham,ham,0.889277,0.110723,lol your right. what diet? everyday i cheat anyway. i'm meant to be a fatty :(
+test,sms_test_189,ham,ham,0.913476,0.086524,"swhrt how u dey,hope ur ok, tot about u 2day.love n miss.take care."
+test,sms_test_190,ham,ham,0.917598,0.082402,ello babe u ok?
+test,sms_test_191,ham,ham,0.948006,0.051994,boy; i love u grl: hogolo boy: gold chain kodstini grl: agalla boy: necklace madstini grl: agalla boy: hogli 1 mutai eerulli kodthini! grl: i love u kano;-)
+test,sms_test_192,ham,ham,0.869718,0.130282,i'm now but have to wait till 2 for the bus to pick me.
+test,sms_test_193,ham,ham,0.925880,0.074120,ya srsly better than yi tho
+test,sms_test_194,spam,spam,0.274500,0.725500,free entry in 2 a wkly comp to win fa cup final tkts 21st may 2005. text fa to 87121 to receive entry question(std txt rate)t&c's apply 08452810075over18's
+test,sms_test_195,ham,ham,0.878946,0.121054,honey boo i'm missing u.
+test,sms_test_196,ham,ham,0.919443,0.080557,thats cool. i liked your photos. you are very sexy!
+test,sms_test_197,spam,ham,0.783420,0.216580,u have a secret admirer who is looking 2 make contact with u-find out who they r*reveal who thinks ur so special-call on 09065171142-stopsms-08
+test,sms_test_198,ham,ham,0.900616,0.099384,hey do you want anything to buy:)
+test,sms_test_199,spam,spam,0.363582,0.636418,ur cash-balance is currently 500 pounds - to maximize ur cash-in now send go to 86688 only 150p/meg. cc: 08718720201 hg/suite342/2lands row/w1j6hl
+test,sms_test_200,ham,ham,0.885414,0.114586,hey r ?_ still online? i've finished the formatting...
+test,sms_test_201,ham,ham,0.933715,0.066285,why she wants to talk to me
+test,sms_test_202,ham,ham,0.889886,0.110114,no he didn't. spring is coming early yay!
+test,sms_test_203,ham,ham,0.922414,0.077586,hey happy birthday...
+test,sms_test_204,ham,ham,0.783517,0.216483,2marrow only. wed at  &lt;#&gt;  to 2 aha.
+test,sms_test_205,spam,spam,0.281274,0.718726,do you want a new nokia 3510i colour phone delivered tomorrow? with 200 free minutes to any mobile + 100 free text + free camcorder reply or call 08000930705
+test,sms_test_206,ham,ham,0.887768,0.112232,fffff. can you text kadeem or are you too far gone
+test,sms_test_207,ham,ham,0.786867,0.213133,"no we put party 7 days a week and study lightly, i think we need to draw in some custom checkboxes so they know we're hardcore"
+test,sms_test_208,ham,ham,0.735394,0.264606,i have had two more letters from . i will copy them for you cos one has a message for you. speak soon
+test,sms_test_209,ham,ham,0.937379,0.062621,can do lor...
+test,sms_test_210,ham,ham,0.877212,0.122788,dont put your phone on silent mode ok
+test,sms_test_211,ham,ham,0.952706,0.047294,shall i ask one thing if you dont mistake me.
+test,sms_test_212,ham,ham,0.932672,0.067328,"sorry that took so long, omw now"
+test,sms_test_213,ham,ham,0.923816,0.076184,either way works for me. i am  &lt;#&gt;  years old. hope that doesnt bother you.
+test,sms_test_214,ham,ham,0.923637,0.076363,my superior telling that friday is leave for all other department except ours:)so it will be leave for you:)any way call waheed fathima hr and conform it:)
+test,sms_test_215,ham,ham,0.917154,0.082846,all done? all handed in? celebrations in full swing yet?
+test,sms_test_216,ham,ham,0.929552,0.070448,hi. happy new year. i dont mean to intrude but can you pls let me know how much tuition you paid last semester and how much this semester is. thanks
+test,sms_test_217,ham,ham,0.822127,0.177873,wot u up 2? thout u were gonna call me!! txt bak luv k
+test,sms_test_218,spam,spam,0.389974,0.610026,"final chance! claim ur ??150 worth of discount vouchers today! text yes to 85023 now! savamob, member offers mobile! t cs savamob pobox84, m263uz. ??3.00 subs 16"
+test,sms_test_219,ham,ham,0.926112,0.073888,that sucks. i'll go over so u can do my hair. you'll do it free right?
+test,sms_test_220,ham,ham,0.849831,0.150169,"pete,is this your phone still? its jenny from college and leanne.what are you up to now?:)"
+test,sms_test_221,ham,ham,0.893267,0.106733,how u doin baby girl ?? hope u are okay every time i call ure phone is off! i miss u get in touch
+test,sms_test_222,spam,ham,0.831776,0.168224,"customer service announcement. we recently tried to make a delivery to you but were unable to do so, please call 07099833605 to re-schedule. ref:9280114"
+test,sms_test_223,ham,ham,0.944182,0.055818,sorry that was my uncle. i.ll keep in touch
+test,sms_test_224,ham,ham,0.808456,0.191544,yo yo yo byatch whassup?
+test,sms_test_225,ham,ham,0.929539,0.070461,cool. do you like swimming? i have a pool and jacuzzi at my house.
+test,sms_test_226,ham,ham,0.900904,0.099096,ma head dey swell oh. thanks for making my day
+test,sms_test_227,ham,ham,0.935128,0.064872,ok lor then we go tog lor...
+test,sms_test_228,ham,ham,0.794058,0.205942,"sorry, i'll call later"
+test,sms_test_229,ham,ham,0.827451,0.172549,eh u send wrongly lar...
+test,sms_test_230,ham,ham,0.937807,0.062193,no calls..messages..missed calls
+test,sms_test_231,spam,spam,0.298892,0.701108,your b4u voucher w/c 27/03 is marsms. log onto www.b4utele.com for discount credit. to opt out reply stop. customer care call 08717168528
+test,sms_test_232,spam,ham,0.575960,0.424040,private! your 2003 account statement for shows 800 un-redeemed s. i. m. points. call 08719899230 identifier code: 41685 expires 07/11/04
+test,sms_test_233,ham,ham,0.924358,0.075642,am slow in using biola's fne
+test,sms_test_234,ham,ham,0.691317,0.308683,"indians r poor but india is not a poor country. says one of the swiss bank directors. he says that \ &lt;#&gt;  lac crore\"" of indian money is deposited in swiss banks which can be used for 'taxless' budget for  &lt;#&gt;  yrs. can give  &lt;#&gt;  crore jobs to all indians. from any village to delhi 4 lane roads. forever free power suply to more than  &lt;#&gt;  social projects. every citizen can get monthly  &lt;#&gt; /- for  &lt;#&gt;  yrs. no need of world bank &amp; imf loan. think how our money is blocked by rich politicians. we have full rights against corrupt politicians. itna forward karo ki pura india padhe.g.m.\"""""
+test,sms_test_235,ham,ham,0.957984,0.042016,"fuck babe, i miss you sooooo much !! i wish you were here to sleep with me ... my bed is so lonely ... i go now, to sleep ... to dream of you, my love ..."
+test,sms_test_236,ham,ham,0.930751,0.069249,hope you are having a great day.
+test,sms_test_237,ham,ham,0.867337,0.132663,just trying to figure out when i'm suppose to see a couple different people this week. we said we'd get together but i didn't set dates
+test,sms_test_238,ham,ham,0.949060,0.050940,did u got that persons story
+test,sms_test_239,ham,ham,0.925120,0.074880,height of confidence: all the aeronautics professors wer calld &amp; they wer askd 2 sit in an aeroplane. aftr they sat they wer told dat the plane ws made by their students. dey all hurried out of d plane.. bt only 1 didnt move... he said:\if it is made by my students
+test,sms_test_240,ham,ham,0.969236,0.030764,even my brother is not like to speak with me. they treat me like aids patent.
+test,sms_test_241,ham,ham,0.918491,0.081509,no problem baby. is this is a good time to talk? i called and left a message.
+test,sms_test_242,spam,spam,0.437869,0.562131,dont forget you can place as many free requests with 1stchoice.co.uk as you wish. for more information call 08707808226.
+test,sms_test_243,ham,ham,0.935880,0.064120,good morning princess! have a great day!
+test,sms_test_244,ham,ham,0.870825,0.129175,hey tmr meet at bugis 930 ?
+test,sms_test_245,ham,ham,0.889504,0.110496,i will reach before ten morning
+test,sms_test_246,ham,ham,0.849394,0.150606,"today is \song dedicated day..\"" which song will u dedicate for me? send this to all ur valuable frnds but first rply me..."""
+test,sms_test_247,ham,ham,0.934224,0.065776,but really quite funny lor wat... then u shd haf run shorter distance wat...
+test,sms_test_248,ham,ham,0.888406,0.111594,"wiskey brandy rum gin beer vodka scotch shampain wine \kudi\""yarasu dhina vaazhthukkal. .."""
+test,sms_test_249,spam,spam,0.314522,0.685478,"welcome to uk-mobile-date this msg is free giving you free calling to 08719839835. future mgs billed at 150p daily. to cancel send \go stop\"" to 89123"""
+test,sms_test_250,ham,ham,0.901719,0.098281,no wonder... cos i dun rem seeing a silver car... but i thk i saw a black one...
+test,sms_test_251,ham,ham,0.846818,0.153182,its a valentine game. . . send dis msg to all ur friends. .. if 5 answers r d same then someone really loves u. ques- which colour suits me the best?rply me
+test,sms_test_252,ham,ham,0.731147,0.268853,"sir, waiting for your letter."
+test,sms_test_253,spam,ham,0.655756,0.344244,3. you have received your mobile content. enjoy
+test,sms_test_254,ham,ham,0.909501,0.090499,home so we can always chat
+test,sms_test_255,ham,ham,0.694981,0.305019,i'm at home. please call
+test,sms_test_256,ham,ham,0.881897,0.118103,ffffffffff. alright no way i can meet up with you sooner?
+test,sms_test_257,ham,ham,0.933516,0.066484,wishing you a beautiful day. each moment revealing even more things to keep you smiling. do enjoy it.
+test,sms_test_258,ham,ham,0.914614,0.085386,today is accept day..u accept me as? brother sister lover dear1 best1 clos1 lvblefrnd jstfrnd cutefrnd lifpartnr belovd swtheart bstfrnd no rply means enemy
+test,sms_test_259,ham,ham,0.925901,0.074099,cool. so how come you havent been wined and dined before?
+test,sms_test_260,spam,ham,0.605619,0.394381,want the latest video handset? 750 anytime any network mins? half price line rental? reply or call 08000930705 for delivery tomorrow
+test,sms_test_261,ham,ham,0.735997,0.264003,you should get more chicken broth if you want ramen unless there's some i don't know about
+test,sms_test_262,spam,ham,0.729401,0.270599,"january male sale! hot gay chat now cheaper, call 08709222922. national rate from 1.5p/min cheap to 7.8p/min peak! to stop texts call 08712460324 (10p/min)"
+test,sms_test_263,ham,ham,0.884841,0.115159,"goodnight, sleep well da please take care pa. please."
+test,sms_test_264,ham,ham,0.758205,0.241795,i cant pick the phone right now. pls send a message
+test,sms_test_265,ham,ham,0.967688,0.032312,u haven??t lost me ill always b here 4u.i didn??t intend 2 hurt u but i never knew how u felt about me when iwas+marine&that??s what itried2tell urmom.i careabout u
+test,sms_test_266,ham,ham,0.939009,0.060991,ok lor... sony ericsson salesman... i ask shuhui then she say quite gd 2 use so i considering...
+test,sms_test_267,ham,ham,0.940190,0.059810,ha ha ha good joke. girls are situation seekers.
+test,sms_test_268,ham,ham,0.925209,0.074791,"storming msg: wen u lift d phne, u say \hello\"" do u knw wt is d real meaning of hello?? . . . it's d name of a girl..! . . . yes.. and u knw who is dat girl?? \""margaret hello\"" she is d girlfrnd f grahmbell who invnted telphone... . . . . moral:one can 4get d name of a person"
+test,sms_test_269,ham,ham,0.748835,0.251165,customer place i will call you.
+test,sms_test_270,ham,ham,0.905182,0.094818,sorry. || mail? ||
+test,sms_test_271,ham,ham,0.923475,0.076525,i want to sent  &lt;#&gt; mesages today. thats y. sorry if i hurts
+test,sms_test_272,ham,ham,0.943900,0.056100,i know she called me
+test,sms_test_273,ham,ham,0.922491,0.077509,also maaaan are you missing out
+test,sms_test_274,ham,ham,0.898096,0.101904,k:)k:)what are detail you want to transfer?acc no enough?
+test,sms_test_275,ham,ham,0.928126,0.071874,lemme know when you're here
+test,sms_test_276,spam,ham,0.931991,0.068009,babe: u want me dont u baby! im nasty and have a thing 4 filthyguys. fancy a rude time with a sexy bitch. how about we go slo n hard! txt xxx slo(4msgs)
+test,sms_test_277,ham,ham,0.941593,0.058407,short but cute: \be a good person
+test,sms_test_278,ham,ham,0.913388,0.086612,cold. dont be sad dear
+test,sms_test_279,ham,ham,0.917259,0.082741,unfortunately i've just found out that we have to pick my sister up from the airport that evening so don't think i'll be going out at all. we should try to go out one of th
+test,sms_test_280,ham,ham,0.841910,0.158090,"sure, if i get an acknowledgement from you that it's astoundingly tactless and generally faggy to demand a blood oath fo"
+test,sms_test_281,ham,ham,0.955186,0.044814,sad story of a man - last week was my b'day. my wife did'nt wish me. my parents forgot n so did my kids . i went to work. even my colleagues did not wish.
+test,sms_test_282,ham,ham,0.959584,0.040416,why don't you go tell your friend you're not sure you want to live with him because he smokes too much then spend hours begging him to come smoke
+test,sms_test_283,ham,ham,0.891666,0.108334,carlos says he'll be at mu in  &lt;#&gt;  minutes
+test,sms_test_284,ham,ham,0.728167,0.271833,well. im computerless. time to make some oreo truffles
+test,sms_test_285,ham,ham,0.922209,0.077791,i am in a marriage function
+test,sms_test_286,spam,spam,0.351429,0.648571,"hack chat. get backdoor entry into 121 chat rooms at a fraction of the cost. reply neo69 or call 09050280520, to subscribe 25p pm. dps, bcm box 8027 ldn, wc1n3xx"
+test,sms_test_287,ham,ham,0.934939,0.065061,yes..he is really great..bhaji told kallis best cricketer after sachin in world:).very tough to get out.
+test,sms_test_288,ham,ham,0.883407,0.116593,boo i'm on my way to my moms. she's making tortilla soup. yummmm
+test,sms_test_289,ham,ham,0.758206,0.241794,carlos'll be here in a minute if you still need to buy
+test,sms_test_290,ham,ham,0.864692,0.135308,it only does simple arithmetic not percentages.
+test,sms_test_291,ham,ham,0.897725,0.102275,k actually can you guys meet me at the sunoco on howard? it should be right on the way
+test,sms_test_292,ham,ham,0.951860,0.048140,pls help me tell ashley that i cant find her number oh
+test,sms_test_293,ham,ham,0.860180,0.139820,okie
+test,sms_test_294,ham,ham,0.853294,0.146706,i just saw ron burgundy captaining a party boat so yeah
+test,sms_test_295,ham,ham,0.763639,0.236361,"aight we can pick some up, you open before tonight?"
+test,sms_test_296,ham,ham,0.823466,0.176534,tmrw. im finishing 9 doors
+test,sms_test_297,ham,ham,0.902490,0.097510,what is your record for one night? :)
+test,sms_test_298,ham,ham,0.874110,0.125890,"dear hero,i am leaving to qatar tonite for an apt opportunity.pls do keep in touch at  &lt;email&gt; ,kerala"
+test,sms_test_299,ham,ham,0.922684,0.077316,sounds better than my evening im just doing my costume. im not sure what time i finish tomorrow but i will txt you at the end.
+test,sms_test_300,ham,ham,0.915884,0.084116,i ask if u meeting da ge tmr nite...
+test,sms_test_301,ham,ham,0.897260,0.102740,yes baby! we can study all the positions of the kama sutra ;)
+test,sms_test_302,ham,ham,0.854247,0.145753,am going to take bath ill place the key in window:-)
+test,sms_test_303,ham,ham,0.876513,0.123487,hey mr whats the name of that bill brison book the one about language and words
+test,sms_test_304,ham,ham,0.885887,0.114113,oh and by the way you do have more food in your fridge! want to go out for a meal tonight?
+test,sms_test_305,spam,spam,0.445222,0.554778,"today's offer! claim ur ??150 worth of discount vouchers! text yes to 85023 now! savamob, member offers mobile! t cs 08717898035. ??3.00 sub. 16 . unsub reply x"
+test,sms_test_306,ham,ham,0.964506,0.035494,great. i was getting worried about you. just know that a wonderful and caring person like you will have only the best in life. know that u r wonderful and god's love is yours.
+test,sms_test_307,spam,ham,0.812518,0.187482,hi if ur lookin 4 saucy daytime fun wiv busty married woman am free all next week chat now 2 sort time 09099726429 janinexx calls??1/minmobsmorelkpobox177hp51fl
+test,sms_test_308,ham,ham,0.860180,0.139820,u 2.
+test,sms_test_309,ham,ham,0.918451,0.081549,we are both fine. thanks
+test,sms_test_310,ham,ham,0.900230,0.099770,when can ?_ come out?
+test,sms_test_311,spam,ham,0.696805,0.303195,please call 08712402972 immediately as there is an urgent message waiting for you
+test,sms_test_312,ham,ham,0.893128,0.106872,but that's on ebay it might be less elsewhere.
+test,sms_test_313,ham,ham,0.893715,0.106285,pls pls find out from aunt nike.
+test,sms_test_314,ham,ham,0.918290,0.081710,not course. only maths one day one chapter with in one month we can finish.
+test,sms_test_315,spam,ham,0.735580,0.264420,i don't know u and u don't know me. send chat to 86688 now and let's find each other! only 150p/msg rcvd. hg/suite342/2lands/row/w1j6hl ldn. 18 years or over.
+test,sms_test_316,ham,ham,0.701695,0.298305,hey i booked the kb on sat already... what other lessons are we going for ah? keep your sat night free we need to meet and confirm our lodging
+test,sms_test_317,ham,ham,0.821576,0.178424,nope. i just forgot. will show next week
+test,sms_test_318,ham,ham,0.898341,0.101659,i'm really not up to it still tonight babe
+test,sms_test_319,ham,ham,0.884773,0.115227,omg it could snow here tonite!
+test,sms_test_320,ham,ham,0.858033,0.141967,oh. u must have taken your real valentine out shopping first.
+test,sms_test_321,ham,ham,0.947691,0.052309,everybody had fun this evening. miss you.
+test,sms_test_322,ham,ham,0.867882,0.132118,ok ok take care. i can understand.
+test,sms_test_323,ham,ham,0.972862,0.027138,i felt so...not any conveying reason.. ese he... what about me?
+test,sms_test_324,ham,ham,0.892975,0.107025,"i'm not coming over, do whatever you want"
+test,sms_test_325,ham,ham,0.810839,0.189161,i will once i get home
+test,sms_test_326,ham,ham,0.926123,0.073877,probably earlier than that if the station's where i think it is
+test,sms_test_327,ham,ham,0.897513,0.102487,ok but tell me half an hr b4 u come i need 2 prepare.
+test,sms_test_328,ham,ham,0.855156,0.144844,"we're all getting worried over here, derek and taylor have already assumed the worst"
+test,sms_test_329,ham,ham,0.915592,0.084408,convey my regards to him
+test,sms_test_330,ham,ham,0.948856,0.051144,hey! congrats 2u2. id luv 2 but ive had 2 go home!
+test,sms_test_331,ham,ham,0.906551,0.093449,"theoretically yeah, he could be able to come"
+test,sms_test_332,ham,ham,0.899451,0.100549,ok. not sure what time tho as not sure if can get to library before class. will try. see you at some point! have good eve.
+test,sms_test_333,ham,ham,0.925372,0.074628,"\are you comingdown later?\"""""
+test,sms_test_334,ham,ham,0.916400,0.083600,hope you are having a good week. just checking in
+test,sms_test_335,ham,ham,0.895794,0.104206,pls dont forget to study
+test,sms_test_336,ham,ham,0.963735,0.036265,"says that he's quitting at least5times a day so i wudn't take much notice of that. nah, she didn't mind. are you gonna see him again? do you want to come to taunton tonight? u can tell me all about !"
+test,sms_test_337,ham,ham,0.886131,0.113869,tmr timin still da same wat cos i got lesson until 6...
+test,sms_test_338,ham,ham,0.903901,0.096099,i reach home safe n sound liao...
+test,sms_test_339,ham,ham,0.747218,0.252782,"\cheers for callin babe.sozi culdnt talkbut i wannatell u details later wenwecan chat properly x\"""""
+test,sms_test_340,ham,ham,0.914816,0.085184,"haha figures, well i found the piece and priscilla's bowl"
+test,sms_test_341,ham,ham,0.875920,0.124080,do u ever get a song stuck in your head for no reason and it won't go away til u listen to it like 5 times?
+test,sms_test_342,ham,ham,0.918006,0.081994,dai i downloaded but there is only exe file which i can only run that exe after installing.
+test,sms_test_343,ham,ham,0.719838,0.280162,"i??m cool ta luv but v.tired 2 cause i have been doin loads of planning all wk, we have got our social services inspection at the nursery! take care & spk sn x."
+test,sms_test_344,spam,spam,0.381471,0.618529,"urgent! your mobile no. was awarded ??2000 bonus caller prize on 5/9/03 this is our final try to contact u! call from landline 09064019788 box42wr29c, 150ppm"
+test,sms_test_345,ham,ham,0.840431,0.159569,"now, whats your house # again ? and do you have any beer there ?"
+test,sms_test_346,ham,ham,0.753858,0.246142,thanks for yesterday sir. you have been wonderful. hope you enjoyed the burial. mojibiola
+test,sms_test_347,ham,ham,0.938894,0.061106,anything lor is she coming?
+test,sms_test_348,ham,ham,0.914739,0.085261,"lol .. *grins* .. i'm not babe, but thanks for thinking of me!"
+test,sms_test_349,ham,ham,0.958589,0.041411,that day you asked about anand number. why:-)
+test,sms_test_350,ham,ham,0.882406,0.117594,as in different styles?
+test,sms_test_351,ham,ham,0.857801,0.142199,same. wana plan a trip sometme then
+test,sms_test_352,ham,ham,0.884814,0.115186,"i got arrested for possession at, i shit you not,  &lt;time&gt;  pm"
+test,sms_test_353,ham,ham,0.936950,0.063050,"yes, princess. are you going to make me moan?"
+test,sms_test_354,ham,ham,0.900160,0.099840,bognor it is! should be splendid at this time of year.
+test,sms_test_355,ham,ham,0.941348,0.058652,"i am in tirupur da, once you started from office call me."
+test,sms_test_356,ham,ham,0.775749,0.224251,k.k:)i'm going to tirunelvali this week to see my uncle ..i already spend the amount by taking dress .so only i want money.i will give it on feb 1
+test,sms_test_357,ham,ham,0.911497,0.088503,im good! i have been thinking about you...
+test,sms_test_358,ham,ham,0.792163,0.207837,so what did the bank say about the money?
+test,sms_test_359,spam,spam,0.194270,0.805730,buy space invaders 4 a chance 2 win orig arcade game console. press 0 for games arcade (std wap charge) see o2.co.uk/games 4 terms + settings. no purchase
+test,sms_test_360,spam,spam,0.074968,0.925032,"for ur chance to win ??250 cash every wk txt: play to 83370. t's&c's www.music-trivia.net custcare 08715705022, 1x150p/wk."
+test,sms_test_361,ham,ham,0.946841,0.053159,"i don't know, same thing that's wrong everyso often, he panicks starts goin on bout not bein good enough ??_"
+test,sms_test_362,ham,ham,0.890713,0.109287,now that you have started dont stop. just pray for more good ideas and anything i see that can help you guys i.ll forward you a link.
+test,sms_test_363,ham,ham,0.932693,0.067307,"i'm not smoking while people use \wylie smokes too much\"" to justify ruining my shit"""
+test,sms_test_364,ham,ham,0.876111,0.123889,yup. thk of u oso boring wat.
+test,sms_test_365,ham,ham,0.950107,0.049893,you could have seen me..i did't recognise you face.:)
+test,sms_test_366,spam,spam,0.080477,0.919523,win a year supply of cds 4 a store of ur choice worth ??500 & enter our ??100 weekly draw txt music to 87066 ts&cs www.ldew.com.subs16+1win150ppmx3
+test,sms_test_367,ham,ham,0.859380,0.140620,thanks for understanding. i've been trying to tell sura that.
+test,sms_test_368,ham,ham,0.914776,0.085224,am watching house ??? very entertaining ??? am getting the whole hugh laurie thing ??? even with the stick ??? indeed especially with the stick.
+test,sms_test_369,ham,ham,0.921240,0.078760,yar... i tot u knew dis would happen long ago already.
+test,sms_test_370,spam,spam,0.397729,0.602271,network operator. the service is free. for t & c's visit 80488.biz
+test,sms_test_371,spam,spam,0.307562,0.692438,ur cash-balance is currently 500 pounds - to maximize ur cash-in now send collect to 83600 only 150p/msg. cc: 08718720201 po box 114/14 tcr/w1
+test,sms_test_372,ham,ham,0.946258,0.053742,she's borderline but yeah whatever.
+test,sms_test_373,ham,ham,0.933433,0.066567,"night night, see you tomorrow"
+test,sms_test_374,spam,spam,0.297502,0.702498,do you want a new nokia 3510i colour phone deliveredtomorrow? with 300 free minutes to any mobile + 100 free texts + free camcorder reply or call 08000930705.
+test,sms_test_375,ham,ham,0.810480,0.189520,"sorry, i'll call later  &lt;#&gt; mins"
+test,sms_test_376,spam,spam,0.125244,0.874756,win a ??1000 cash prize or a prize worth ??5000
+test,sms_test_377,ham,ham,0.901783,0.098217,"oh, yes, i've just been a little under the weather so i've kind of been coccooning at home"
+test,sms_test_378,ham,ham,0.845888,0.154112,i'm already back home so no probably not
+test,sms_test_379,ham,ham,0.921599,0.078401,where are you lover ? i need you ...
+test,sms_test_380,ham,ham,0.860180,0.139820,"nah, i'm a perpetual dd"
+test,sms_test_381,spam,ham,0.548997,0.451003,had your mobile 10 mths? update to latest orange camera/video phones for free. save ??s with free texts/weekend calls. text yes for a callback orno to opt out
+test,sms_test_382,ham,ham,0.794058,0.205942,"sorry, i'll call later"
+test,sms_test_383,ham,ham,0.939398,0.060602,eh u remember how 2 spell his name... yes i did. he v naughty make until i v wet.
+test,sms_test_384,ham,ham,0.815305,0.184695,e admin building there? i might b slightly earlier... i'll call u when i'm reaching...
+test,sms_test_385,ham,ham,0.961475,0.038525,"well, i was about to give up cos they all said no they didn???t do one nighters. i persevered and found one but it is very cheap so i apologise in advance. it is just somewhere to sleep isnt it?"
+test,sms_test_386,ham,ham,0.945192,0.054808,me fine..absolutly fine
+test,sms_test_387,spam,spam,0.298250,0.701750,"you've won tkts to the euro2004 cup final or ??800 cash, to collect call 09058099801 b4190604, pobox 7876150ppm"
+test,sms_test_388,ham,ham,0.907248,0.092752,"dont pack what you can buy at any store.like cereals. if you must pack food, pack gari or something 9ja that you will miss."
+test,sms_test_389,ham,ham,0.964819,0.035181,"she said,'' do u mind if i go into the bedroom for a minute ? '' ''ok'', i sed in a sexy mood. she came out 5 minuts latr wid a cake...n my wife,"
+test,sms_test_390,ham,ham,0.849560,0.150440,"can meh? thgt some will clash... really ah, i dun mind... i dun seen to have lost any weight... gee..."
+test,sms_test_391,spam,spam,0.225674,0.774326,+123 congratulations - in this week's competition draw u have won the ??1450 prize to claim just call 09050002311 b4280703. t&cs/stop sms 08718727868. over 18 only 150ppm
+test,sms_test_392,ham,ham,0.909968,0.090032,when u wana see it then
+test,sms_test_393,ham,ham,0.869261,0.130739,unlimited texts. limited minutes.
+test,sms_test_394,ham,ham,0.894282,0.105718,excellent! wish we were together right now!
+test,sms_test_395,ham,ham,0.872095,0.127905,"7 wonders in my world 7th you 6th ur style 5th ur smile 4th ur personality 3rd ur nature 2nd ur sms and 1st \ur lovely friendship\""... good morning dear"""
+test,sms_test_396,ham,ham,0.910523,0.089477,huh so early.. then ?_ having dinner outside izzit?
+test,sms_test_397,ham,ham,0.824435,0.175565,whens your radio show?
+test,sms_test_398,spam,ham,0.937100,0.062900,would you like to see my xxx pics they are so hot they were nearly banned in the uk!
+test,sms_test_399,ham,ham,0.950900,0.049100,dunno cos i was v late n when i reach they inside already... but we ate spageddies lor... it's e gals who r laughing at me lor...
+test,sms_test_400,spam,spam,0.488607,0.511393,"got what it takes 2 take part in the wrc rally in oz? u can with lucozade energy! text rally le to 61200 (25p), see packs or lucozade.co.uk/wrc & itcould be u!"
+test,sms_test_401,spam,spam,0.476858,0.523142,"thanks for your ringtone order, reference number x49. your mobile will be charged 4.50. should your tone not arrive please call customer services 09065989182. from: [colour=red]text[/colour]txtstar"
+test,sms_test_402,ham,ham,0.869820,0.130180,i told your number to gautham..
+test,sms_test_403,ham,ham,0.874411,0.125589,when did i use soc... i use it only at home... ?? dunno how 2 type it in word ar...
+test,sms_test_404,ham,ham,0.849229,0.150771,i will reach ur home in  &lt;#&gt;  minutes
+test,sms_test_405,ham,ham,0.880807,0.119193,okie ?_ wan meet at bishan? cos me at bishan now. i'm not driving today.
+test,sms_test_406,ham,ham,0.737048,0.262952,ok leave no need to ask
+test,sms_test_407,ham,ham,0.865316,0.134684,"goodmorning, today i am late for  &lt;#&gt; min."
+test,sms_test_408,ham,ham,0.910235,0.089765,good. no swimsuit allowed :)
+test,sms_test_409,ham,ham,0.918037,0.081963,it's ok i wun b angry. msg u aft i come home tonight.
+test,sms_test_410,ham,ham,0.790505,0.209495,thanks for picking up the trash.
+test,sms_test_411,ham,ham,0.914261,0.085739,"yeah i am, so i'll leave maybe 7ish?"
+test,sms_test_412,ham,ham,0.833140,0.166860,yun buying... but school got offer 2000 plus only...
+test,sms_test_413,ham,ham,0.898070,0.101930,u in town alone?
+test,sms_test_414,ham,ham,0.854348,0.145652,at home also.
+test,sms_test_415,spam,ham,0.565649,0.434351,freemsg: fancy a flirt? reply date now & join the uks fastest growing mobile dating service. msgs rcvd just 25p to optout txt stop to 83021. reply date now!
+test,sms_test_416,ham,ham,0.879154,0.120846,oh ok no prob..
+test,sms_test_417,ham,ham,0.900139,0.099861,hi where you. you in home or calicut?
+test,sms_test_418,ham,ham,0.962143,0.037857,"yeah, in fact he just asked if we needed anything like an hour ago. when and how much?"
+test,sms_test_419,ham,ham,0.909964,0.090036,mark works tomorrow. he gets out at 5. his work is by your house so he can meet u afterwards.
+test,sms_test_420,spam,ham,0.577506,0.422494,"rock yr chik. get 100's of filthy films &xxx pics on yr phone now. rply filth to 69669. saristar ltd, e14 9yt 08701752560. 450p per 5 days. stop2 cancel"
+test,sms_test_421,ham,ham,0.907257,0.092743,our ride equally uneventful - not too many of those pesky cyclists around at that time of night ;).
+test,sms_test_422,ham,ham,0.782623,0.217377,i have to take exam with in march 3
+test,sms_test_423,ham,ham,0.813346,0.186654,prepare to be pleasured :)
+test,sms_test_424,ham,ham,0.857975,0.142025,"aight, can you text me the address?"
+test,sms_test_425,ham,ham,0.847326,0.152674,it has everything to do with the weather. keep extra warm. its a cold but nothing serious. pls lots of vitamin c
+test,sms_test_426,ham,ham,0.880464,0.119536,of course. i guess god's just got me on hold right now.
+test,sms_test_427,ham,ham,0.873544,0.126456,hope things went well at 'doctors' ;) reminds me i still need 2go.did u c d little thing i left in the lounge?
+test,sms_test_428,ham,ham,0.968402,0.031598,"you are everywhere dirt, on the floor, the windows, even on my shirt. and sometimes when i open my mouth, you are all that comes flowing out. i dream of my world without you, then half my chores are out too. a time of joy for me, lots of tv shows i.ll see. but i guess like all things you just must exist, like rain, hail and mist, and when my time here is done, you and i become one."
+test,sms_test_429,ham,ham,0.900658,0.099342,i'm freezing and craving ice. fml
+test,sms_test_430,ham,ham,0.922504,0.077496,aiyo u so poor thing... then u dun wan 2 eat? u bathe already?
+test,sms_test_431,ham,ham,0.595490,0.404510,host-based idps for linux systems.
+test,sms_test_432,spam,spam,0.410752,0.589248,"urgent! your mobile no 07xxxxxxxxx won a ??2,000 bonus caller prize on 02/06/03! this is the 2nd attempt to reach you! call 09066362231 asap! box97n7qp, 150ppm"
+test,sms_test_433,ham,ham,0.772385,0.227615,what happened to our yo date?
+test,sms_test_434,ham,ham,0.953776,0.046224,so what about you. what do you remember
+test,sms_test_435,ham,ham,0.834101,0.165899,i might go 2 sch. yar at e salon now v boring.
+test,sms_test_436,spam,ham,0.696805,0.303195,please call 08712402779 immediately as there is an urgent message waiting for you
+test,sms_test_437,ham,ham,0.900890,0.099110,annoying isn't it.
+test,sms_test_438,ham,ham,0.876230,0.123770,hey next sun 1030 there's a basic yoga course... at bugis... we can go for that... pilates intro next sat.... tell me what time you r free
+test,sms_test_439,ham,ham,0.945654,0.054346,k..i deleted my contact that why?
+test,sms_test_440,spam,spam,0.297502,0.702498,do you want a new nokia 3510i colour phone deliveredtomorrow? with 300 free minutes to any mobile + 100 free texts + free camcorder reply or call 08000930705
+test,sms_test_441,ham,ham,0.886812,0.113188,i wil be there with in  &lt;#&gt;  minutes. got any space
+test,sms_test_442,ham,ham,0.860180,0.139820,beerage?
+test,sms_test_443,ham,ham,0.864880,0.135120,great. never been better. each day gives even more reasons to thank god
+test,sms_test_444,ham,ham,0.782088,0.217912,captain is in our room:)
+test,sms_test_445,ham,ham,0.868533,0.131467,"sir, hope your day is going smoothly. i really hoped i wont have to bother you about this. i have some bills that i can't settle this month. i am out of all extra cash. i know this is a challenging time for you also but i have to let you know."
+test,sms_test_446,ham,ham,0.859088,0.140912,"haha... sounds crazy, dunno can tahan anot..."
+test,sms_test_447,ham,ham,0.794058,0.205942,"sorry, i'll call later"
+test,sms_test_448,ham,ham,0.917089,0.082911,which is why i never wanted to tell you any of this. which is why i'm so short with you and on-edge as of late.
+test,sms_test_449,ham,ham,0.845796,0.154204,have you not finished work yet or something?
+test,sms_test_450,ham,ham,0.975049,0.024951,good afternoon my boytoy. how goes that walking here and there day ? did you get that police abstract? are you still out and about? i wake and miss you babe
+test,sms_test_451,ham,ham,0.894172,0.105828,pleassssssseeeeee tel me v avent done sportsx
+test,sms_test_452,ham,ham,0.954203,0.045797,k..k:)where are you?how did you performed?
+test,sms_test_453,ham,ham,0.906570,0.093430,ok thanx...
+test,sms_test_454,ham,ham,0.935405,0.064595,pick you up bout 7.30ish? what time are  and that going?
+test,sms_test_455,ham,ham,0.830254,0.169746,wat uniform? in where get?
+test,sms_test_456,ham,ham,0.844851,0.155149,ok which your another number
+test,sms_test_457,ham,ham,0.699131,0.300869,chk in ur belovd ms dict
+test,sms_test_458,spam,spam,0.321286,0.678714,urgent this is our 2nd attempt to contact u. your ??900 prize from yesterday is still awaiting collection. to claim call now 09061702893
+test,sms_test_459,ham,ham,0.919301,0.080699,"only just got this message, not ignoring you. yes, i was. shopping that is"
+test,sms_test_460,ham,ham,0.864023,0.135977,i have many dependents
+test,sms_test_461,ham,ham,0.881453,0.118547,i walked an hour 2 c u! doesn??t that show i care y wont u believe im serious?
+test,sms_test_462,ham,ham,0.849017,0.150983,ok no prob...
+test,sms_test_463,ham,ham,0.855316,0.144684,"\aww you must be nearly dead!well jez iscoming over todo some workand that whilltake forever!\"""""
+test,sms_test_464,ham,ham,0.944882,0.055118,wow so healthy. old airport rd lor. cant thk of anything else. but i'll b bathing my dog later.
+test,sms_test_465,ham,ham,0.927612,0.072388,well. you know what i mean. texting
+test,sms_test_466,ham,ham,0.929387,0.070613,y?where u at dogbreath? its just sounding like jan c that??s al!!!!!!!!!
+test,sms_test_467,ham,ham,0.927047,0.072953,anything is valuable in only 2 situations: first- before getting it... second- after loosing it...
+test,sms_test_468,ham,ham,0.707864,0.292136,"i'll get there at 3, unless you guys want me to come some time sooner"
+test,sms_test_469,spam,spam,0.201546,0.798454,"hello from orange. for 1 month's free access to games, news and sport, plus 10 free texts and 20 photo messages, reply yes. terms apply: www.orange.co.uk/ow"
+test,sms_test_470,ham,ham,0.867211,0.132789,your daily text from me ??? a favour this time
+test,sms_test_471,spam,ham,0.577121,0.422879,todays voda numbers ending 7548 are selected to receive a $350 award. if you have a match please call 08712300220 quoting claim code 4041 standard rates app
+test,sms_test_472,ham,ham,0.943320,0.056680,simply sitting and watching match in office..
+test,sms_test_473,ham,ham,0.905398,0.094602,its not that time of the month nor mid of the time?
+test,sms_test_474,ham,ham,0.891772,0.108228,nite nite pocay wocay luv u more than n e thing 4eva i promise ring u 2morrowxxxx
+test,sms_test_475,ham,ham,0.845583,0.154417,"it's fine, imma get a drink or somethin. want me to come find you?"
+test,sms_test_476,ham,ham,0.875254,0.124746,is ur changes 2 da report big? cos i've already made changes 2 da previous report.
+test,sms_test_477,ham,ham,0.955849,0.044151,what you thinked about me. first time you saw me in class.
+test,sms_test_478,ham,ham,0.798494,0.201506,what you need. you have a person to give na.
+test,sms_test_479,ham,ham,0.850099,0.149901,"sometimes we put walls around our hearts,not just to be safe from getting hurt.. but to find out who cares enough to break the walls &amp; get closer.. goodnoon:)"
+test,sms_test_480,ham,ham,0.908008,0.091992,"watching cartoon, listening music &amp; at eve had to go temple &amp; church.. what about u?"
+test,sms_test_481,ham,ham,0.922209,0.077791,am in gobi arts college
+test,sms_test_482,ham,ham,0.874125,0.125875,better. made up for friday and stuffed myself like a pig yesterday. now i feel bleh. but at least its not writhing pain kind of bleh.
+test,sms_test_483,ham,ham,0.829534,0.170466,i always chat with you. in fact i need money can you raise me?
+test,sms_test_484,ham,ham,0.838946,0.161054,u call me alter at 11 ok.
+test,sms_test_485,ham,ham,0.936581,0.063419,"dont give a monkeys wot they think and i certainly don't mind. any friend of mine&all that! just don't sleep wiv , that wud be annoyin!"
+test,sms_test_486,ham,ham,0.919132,0.080868,i wont. so wat's wit the guys
+test,sms_test_487,ham,ham,0.937853,0.062147,"that's good, because i need drugs"
+test,sms_test_488,ham,ham,0.888841,0.111159,i don't think he has spatula hands!
+test,sms_test_489,ham,ham,0.931700,0.068300,"hey, iouri gave me your number, i'm wylie, ryan's friend"
+test,sms_test_490,ham,ham,0.932233,0.067767,ummmmmaah many many happy returns of d day my dear sweet heart.. happy birthday dear
+test,sms_test_491,ham,ham,0.934394,0.065606,"wow. you're right! i didn't mean to do that. i guess once i gave up on boston men and changed my search location to nyc, something changed. cuz on my signin page it still says boston."
+test,sms_test_492,ham,ham,0.876110,0.123890,din i tell u jus now 420
+test,sms_test_493,ham,ham,0.794058,0.205942,"sorry, i'll call later"
+test,sms_test_494,ham,ham,0.771100,0.228900,haha but no money leh... later got to go for tuition... haha and looking for empty slots for driving lessons
+test,sms_test_495,ham,ham,0.861435,0.138565,"i prefer my free days... tues, wed, fri oso can... ?? ask those workin lor..."
+test,sms_test_496,ham,ham,0.950948,0.049052,\hey sorry i didntgive ya a a bellearlier hunny
+test,sms_test_497,ham,ham,0.955186,0.044814,sad story of a man - last week was my b'day. my wife did'nt wish me. my parents forgot n so did my kids . i went to work. even my colleagues did not wish.
+test,sms_test_498,ham,ham,0.816639,0.183361,we confirm eating at esplanade?
+test,sms_test_499,ham,ham,0.801762,0.198238,we have to pick rayan macleran there.

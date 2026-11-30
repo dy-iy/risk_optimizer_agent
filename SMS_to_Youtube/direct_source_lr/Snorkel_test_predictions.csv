@@ -1,0 +1,251 @@
+﻿split,id,gold_label,predicted_label,prob_ham,prob_spam,text
+test,youtube_test_0,spam,ham,0.837501,0.162499,Check out this video on YouTube:﻿
+test,youtube_test_1,ham,ham,0.887703,0.112297,super music﻿
+test,youtube_test_2,spam,ham,0.965311,0.034689,Subscribe my channel  I RECORDING FIFA 15 GOALS WATCH NOW :D﻿
+test,youtube_test_3,ham,ham,0.972109,0.027891,This song is so beauty
+test,youtube_test_4,spam,ham,0.969668,0.030332,SEE SOME MORE SONG OPEN GOOGLE AND TYPE Shakira GuruOfMovie﻿
+test,youtube_test_5,ham,ham,0.987427,0.012573,I like shakira..﻿
+test,youtube_test_6,spam,ham,0.955321,0.044679,Hi. Check out and share our songs.
+test,youtube_test_7,ham,ham,0.970741,0.029259,I like this song ﻿
+test,youtube_test_8,spam,ham,0.985529,0.014471,"Hello everyone :) I know most of you probably pass up these kind of comments, but for those who are still reading this, thanks! I don’t have any money for advertisements, no chance of getting heard, nothing. I live in such a small town... If this comes off as spam, sorry. I’m an instrumental songwriter from Columbus, Mississippi. Please go to my channel and check out my original music. It would be highly appreciated if you thumbs up this comment so my music can be heard! Thank you, Adam Whitney "
+test,youtube_test_9,spam,ham,0.970014,0.029986,Subscribe to my Youtube Channel!! :) Suscribite a mi canal de Youtube -WhatUKnow
+test,youtube_test_10,spam,ham,0.973550,0.026450, subscribe to my feed
+test,youtube_test_11,ham,ham,0.979548,0.020452,Awesome ﻿
+test,youtube_test_12,spam,ham,0.988840,0.011160,i am from Brazil please subscribe my channel love you all﻿
+test,youtube_test_13,ham,ham,0.986303,0.013697,Nice
+test,youtube_test_14,spam,ham,0.988238,0.011762,:) I&#39;ll subscribe to you. You look Nice :)
+test,youtube_test_15,ham,ham,0.971488,0.028512,Waka waka !!!﻿
+test,youtube_test_16,spam,ham,0.995104,0.004896, plz i wilsubscribe me frndzzl subscribe u back
+test,youtube_test_17,spam,ham,0.959435,0.040565,please subscribe to my page. thanks.
+test,youtube_test_18,ham,ham,0.956439,0.043561,Shakira is the best dancer
+test,youtube_test_19,spam,ham,0.988578,0.011422,Hey dickwad - we&#39;re all africans. The colour of your skin just tells us something about how long ago your ancestors left Africa.   Check out Baba Brinkman - he has a song called &quot;I&#39;m A African&quot;   Go learn something.
+test,youtube_test_20,ham,ham,0.952753,0.047247,"This song is special, because is a song for Africa  and I am an African ﻿"
+test,youtube_test_21,spam,ham,0.977545,0.022455,"O peoples of the earth, I have seen how you perform every form of evil at your leisure! You cease not from reveling in that which I hate! Behold, you murder the innocent day and night and plot evil against your neighbor! You stand up for the rights of those who commit abomination and clap your hands as wickedness is celebrated openly in the streets!... O MOST PERVERSE AND ABOMINABLE GENERATION, SHALL I NOT REPAY?!  Hear the Word of The Lord - TrumpetCallOfGodOnline.  co m"
+test,youtube_test_22,spam,ham,0.931070,0.068930,Hey check out our new musicvideo &#39;&#39;Life&#39;s a celebration&#39;&#39; Peace !
+test,youtube_test_23,ham,ham,0.979611,0.020389,Love song﻿
+test,youtube_test_24,ham,ham,0.990728,0.009272,i love u  shakira﻿
+test,youtube_test_25,ham,ham,0.987411,0.012589,Oh my god go to 1 billion of replay i love shakira﻿
+test,youtube_test_26,ham,ham,0.961338,0.038662,OMG LISTEN TO THIS ITS SOO GOOD!! :D﻿
+test,youtube_test_27,ham,ham,0.990689,0.009311,I always have goose bumps at that part
+test,youtube_test_28,ham,ham,0.864597,0.135403,sexy shakira﻿
+test,youtube_test_29,ham,ham,0.991842,0.008158,Shakira voice sound spanish but that is what make the music sound amazing ♥I LOVE IT
+test,youtube_test_30,spam,ham,0.999471,0.000529,subscribe  my
+test,youtube_test_31,spam,ham,0.984885,0.015115,The britishs called that soccer but you know the true word is football and the US Foot is called rugby. That works like that in EUW ( Germany/ Netherland/ France/ Portugal/ Belgium/ Spain/ ... ) Just because the Britishs don&#39;t agree to be like us because they are UNIQUE. That&#39;s the reason why they also refused to have euro (€) as money
+test,youtube_test_32,ham,ham,0.986213,0.013787,Very nice
+test,youtube_test_33,spam,ham,0.986850,0.013150,Pleas subscribe my channel GamezZMTA﻿
+test,youtube_test_34,ham,ham,0.979395,0.020605,Shakira is very beautiful
+test,youtube_test_35,spam,ham,0.981335,0.018665,Thank you. Please give your email. ﻿
+test,youtube_test_36,spam,ham,0.929841,0.070159,My uncle said he will stop smoking if this comment gets 500 likes! Please like this comment! Thanks.﻿
+test,youtube_test_37,ham,ham,0.965767,0.034233,i remember this song!
+test,youtube_test_38,spam,ham,0.896963,0.103037,"Hey, have you tried &quot;DribblePROshot&quot; yet? Just do a search on Google. On their website you will find a useful free video demonstrating the right way to enormously improve your soccer or football skills in no time... It transformed Fausto into a substantially better football/soccer player...to the amazement of his team mates. Hopefully it works for you too."
+test,youtube_test_39,ham,ham,0.992798,0.007202,I love this song because we sing it at Camp all the time!!
+test,youtube_test_40,spam,ham,0.990511,0.009489,Gusttavo Lima Você não me conhece <br />Check out﻿
+test,youtube_test_41,ham,ham,0.995136,0.004864,Shakira I love you
+test,youtube_test_42,spam,ham,0.985529,0.014471,"Hello everyone :) I know most of you probably pass up these kind of comments, but for those who are still reading this, thanks! I don’t have any money for advertisements, no chance of getting heard, nothing. I live in such a small town... If this comes off as spam, sorry. I’m an instrumental songwriter from Columbus, Mississippi. Please go to my channel and check out my original music. It would be highly appreciated if you thumbs up this comment so my music can be heard! Thank you, Adam Whitney "
+test,youtube_test_43,spam,ham,0.992153,0.007847,Wats Good Go Check Out My Music On Da Channel Ik Yall Got me
+test,youtube_test_44,spam,ham,0.969991,0.030009,Please.. Check my channel out:) I subscribe back..;)
+test,youtube_test_45,spam,ham,0.945795,0.054205,"Hello Guys...I Found a Way to Make Money Online You Can Get Paid To Mess Around On Facebook And Twitter! GET PAID UPTO $25 to $35 AN HOUR...Only at 4NetJobs.com Work from the Comfort of your Home... They are Currently Hiring People from all Over the World, For a Wide Range of Social Media Jobs on Sites such as Facebook,Twitter and YouTube You don&#39;t Need any Prior Skills or Experience and You can Begin Work Immediately! You Can Easily Make $4000 to $5000+ Monthly Income…Only at 4NetJobs.com"
+test,youtube_test_46,spam,spam,0.286876,0.713124,"Help shakira&#39;s waka waka be the first song by a female artist to reach 1 billion views.<br />(dark horse is ahead by roughly 100 million more views, and roar has only 50 million more views)<br /><a href=""https://www.youtube.com/watch?v=pRpeEdMmmQ0"">https://www.youtube.com/watch?v=pRpeEdMmmQ0</a>﻿"
+test,youtube_test_47,ham,ham,0.979548,0.020452,awesome
+test,youtube_test_48,ham,ham,0.971488,0.028512,:)
+test,youtube_test_49,ham,ham,0.996558,0.003442,still watching in 2015...﻿
+test,youtube_test_50,ham,ham,0.953628,0.046372,wow
+test,youtube_test_51,ham,ham,0.990394,0.009606,&lt;3 this song so much.SHAKIRA YOUR A REALLY GOOD ARTIST.﻿
+test,youtube_test_52,ham,ham,0.995858,0.004142,She&#39;s so pretty
+test,youtube_test_53,spam,ham,0.972604,0.027396,**CHECK OUT MY NEW MIXTAPE**** **CHECK OUT MY NEW MIXTAPE**** **CHECK OUT MY NEW MIXTAPE*** ***CHECK OUT MY NEW MIXTAPE******CHECK OUT MY NEW MIXTAPE**** **CHECK OUT MY NEW MIXTAPE**** **CHECK OUT MY NEW MIXTAPE*** ***CHECK OUT MY NEW MIXTAPE******CHECK OUT MY NEW MIXTAPE**** **CHECK OUT MY NEW MIXTAPE**** **CHECK OUT MY NEW MIXTAPE*** ***CHECK OUT MY NEW MIXTAPE******CHECK OUT MY NEW MIXTAPE**** **CHECK OUT MY NEW MIXTAPE**** **CHECK OUT MY NEW MIXTAPE*** ***CHECK OUT MY NEW MIXTAPE****
+test,youtube_test_54,ham,ham,0.995136,0.004864,I love you
+test,youtube_test_55,spam,ham,0.991910,0.008090,Subscribe &amp; Like /watch?v=5tu9gN1l310
+test,youtube_test_56,spam,ham,0.980954,0.019046,subscribe to me and I wil subscribe to you back﻿
+test,youtube_test_57,spam,ham,0.984895,0.015105,Yea stil the best WK song ever<br />Thumbs up of you think the same<br />﻿
+test,youtube_test_58,ham,ham,0.953628,0.046372,wow
+test,youtube_test_59,spam,ham,0.959626,0.040374,subscribe now!!!!!! love the song!!!!!! love football!!!
+test,youtube_test_60,ham,ham,0.901302,0.098698,I want new song
+test,youtube_test_61,ham,ham,0.989092,0.010908,She is perfect! &lt;3
+test,youtube_test_62,ham,ham,0.945117,0.054883,THIS IS SHIT AND SOOOOO AUTOTUNED﻿
+test,youtube_test_63,spam,ham,0.945795,0.054205,"Hello Guys...I Found a Way to Make Money Online You Can Get Paid To Mess Around On Facebook And Twitter! GET PAID UPTO $25 to $35 AN HOUR...Only at 4NetJobs.com Work from the Comfort of your Home... They are Currently Hiring People from all Over the World, For a Wide Range of Social Media Jobs on Sites such as Facebook,Twitter and YouTube You don&#39;t Need any Prior Skills or Experience and You can Begin Work Immediately! You Can Easily Make $4000 to $5000+ Monthly Income…Only at 4NetJobs.com"
+test,youtube_test_64,ham,ham,0.979891,0.020109,My friend Sam loves this song😊😊😊😊😊😊😊😊😊😊😊😊😊😊😊😊😊😊😊😊😊😊😊😊😊😊😊😊😊😊😊😊😊😊😊😊😊😊😊😊😊😊😊😊😊😊﻿
+test,youtube_test_65,ham,ham,0.988426,0.011574,Why so many disliked??????!!!!!!😯﻿
+test,youtube_test_66,ham,ham,0.965608,0.034392,This Song will never get old
+test,youtube_test_67,spam,ham,0.974546,0.025454,Can this channel get 500+ subscribers? You can make that happen :D﻿
+test,youtube_test_68,spam,ham,0.891956,0.108044," I really can&#39;t comprehend Miley Cyrus , she actually is a high profile and she tapes herself banging Today a video was leeched with her sucking and fucking The video has been posted at the celebrity website under :  miley-celeb-news.co.uk "
+test,youtube_test_69,spam,spam,0.099635,0.900365,Subscribe and Win a CAP<br />       ☆☆☆☆☆﻿
+test,youtube_test_70,ham,ham,0.986417,0.013583,I heard this when I was only 6 years old and I still love it﻿
+test,youtube_test_71,ham,ham,0.979370,0.020630,OMG LOVE THIS!
+test,youtube_test_72,ham,ham,0.950377,0.049623,shakira is best for worldcup﻿
+test,youtube_test_73,ham,ham,0.993599,0.006401,I loved this song when I was in my teenage years!﻿
+test,youtube_test_74,ham,ham,0.987234,0.012766,cool
+test,youtube_test_75,spam,ham,0.647158,0.352842,Wanna Laugh??? Please SUBSCRIBE to our channel!!!
+test,youtube_test_76,spam,ham,0.728434,0.271566,Northland Paranormal Society is now on YouTube! Check out our channel of real Paranormal evidence!! facebook/ Northland Paranormal Society!!!
+test,youtube_test_77,spam,ham,0.979221,0.020779,"Hey Music Fans I really appreciate any of you who will take the time to read this, and check my music out! I&#39;m just a 15 year old boy DREAMING of being a successful MUSICIAN in the music world. I do lots of covers, and piano covers. But I don&#39;t have money to advertise. A simple thumbs up to my comment, a comment on my videos or a SUBSCRIPTION would be a step forward! It will only be a few seconds of your life that you won&#39;t regret!!! Thank u to all the people who just give me a chance! :)"
+test,youtube_test_78,ham,ham,0.954327,0.045673,Best World Cup Song﻿
+test,youtube_test_79,ham,ham,0.995136,0.004864,I love you Shakiria!!!!!!﻿
+test,youtube_test_80,ham,ham,0.953628,0.046372,wow
+test,youtube_test_81,ham,ham,0.962326,0.037674,....I stil lisening this :)﻿
+test,youtube_test_82,ham,ham,0.971488,0.028512,Ouf Ouf OUFFFFFFFFFFFFFFFFFF!!!!!!!! :)
+test,youtube_test_83,ham,ham,0.934547,0.065453,Your the best♣♥﻿
+test,youtube_test_84,ham,ham,0.991097,0.008903,good!!
+test,youtube_test_85,spam,ham,0.987445,0.012555,Check out my bass cover of hips don&#39;t lie by shakira!
+test,youtube_test_86,ham,ham,0.971488,0.028512,ILOVETHISSONG﻿
+test,youtube_test_87,ham,ham,0.983295,0.016705,i totally love this song. absolutely fantastic! i love ya shakira!﻿
+test,youtube_test_88,spam,ham,0.987200,0.012800,"Hello everyone :) I know most of you probably pass up these kind of comments, but for those who are still reading this, thanks! I don’t have any money for advertisements, no chance of getting heard, nothing... If this comes off as spam, sorry. I am a video animator, just trying to make it up into the video animation industry. Please give me the chance to prove myself to you. Please visit my channel, subscribe if you like and thumb this comment up, so everyone can see! Thank You! "
+test,youtube_test_89,ham,ham,0.971488,0.028512,Shakira :-*
+test,youtube_test_90,spam,ham,0.946547,0.053453,Check out this playlist on YouTube:Central ﻿
+test,youtube_test_91,spam,ham,0.966553,0.033447,"Hey guys and girls check out Comedy Recipe for hilarious you tube videos, pranks, and crank calls!"
+test,youtube_test_92,spam,ham,0.982872,0.017128,I subscribed it<br />﻿
+test,youtube_test_93,ham,ham,0.990728,0.009272,I love shakira<br />❤❤❤❤﻿
+test,youtube_test_94,ham,ham,0.960262,0.039738,this song sucks﻿
+test,youtube_test_95,ham,ham,0.994457,0.005543,I love it
+test,youtube_test_96,ham,ham,0.987427,0.012573,Like﻿
+test,youtube_test_97,ham,ham,0.979149,0.020851,her voice is so wow!
+test,youtube_test_98,spam,ham,0.984581,0.015419,"If you could take time &amp; spare a min to read this, then thank you. <br /><br />Im a rapper, if we&#39;re gonna be honest theres thousands maybe even millions<br /><br />of those in the world but not too many with ambition, dedication &amp; passion.<br /><br />I don&#39;t have money for huge YouTube advertisements or incredible music videos<br /><br />so all im left with is comments to expose my music.<br /><br />If you could take a moment and give me a chance ill make you a believer<br /><br />I would love? nothing more than a loyal following on YouTube. For anyone who <br /><br />Reads this could you press the &quot;THUMBS UP&quot;  others will see it.<br /><br />Doing so will help me push closer to my dream :) Thank You﻿"
+test,youtube_test_99,ham,ham,0.991097,0.008903,wery good﻿
+test,youtube_test_100,spam,spam,0.465124,0.534876,please visit our web: wellcomemd.blogfa.com
+test,youtube_test_101,ham,ham,0.986046,0.013954,God she is so hot
+test,youtube_test_102,spam,ham,0.993105,0.006895,Could Spanish people understand this?<br /><br />Any way&#39;s I how you doing subscribe to me I brake things<br /><br />-_-﻿
+test,youtube_test_103,ham,ham,0.986676,0.013324,Waka waka she rules
+test,youtube_test_104,ham,ham,0.984650,0.015350,You best singer﻿
+test,youtube_test_105,spam,ham,0.909676,0.090324,Check out this video on YouTube:<br />&quot;This Time for Africa&quot;. One for Trayvon!  And Our MOTHERland<br />Thank-you Shakira﻿
+test,youtube_test_106,spam,ham,0.991893,0.008107,Subscribe me please. i&#39;ll promise i&#39;ll sub back﻿
+test,youtube_test_107,spam,spam,0.382000,0.618000,"cool song check out my animal trafficking petition.<br /><a href=""http://www.thepetitionsite.com/387/433/550/stop-animal-trafficking/?cid=headerClick"">http://www.thepetitionsite.com/387/433/550/stop-animal-trafficking/?cid=headerClick</a>﻿"
+test,youtube_test_108,ham,ham,0.987427,0.012573,Like﻿
+test,youtube_test_109,spam,ham,0.767802,0.232198,"Support the fight for your 4th amendment right to privacy in your home.  Stop the NSA spying on Americans with the un Patriot Act Renewal. Rand Paul has spent 10.5 hours on the Senate floor in a Protest and Filibuster fighting for our  Constitution that this Nation is founded on. Join the fight at Rand Paul dot com. Spread The Word. We Have Someone That Cares About Our Nation.  Email your Senators, Congress men and women, tell them to support Rand. Tell the news to support Rand too Senator Rand Paul was up until <a href=""http://www.youtube.com/watch?v=pRpeEdMmmQ0&amp;t=1m00s"">1:00</a> am this passed Saturday morning fighting for our Constitution buy postponing the vote until this week. Our Constitution Matters join Rand in the fight to protect <a href=""http://it.ht"">it.ht</a> to privacy in your home and business.. Senator Rand Paul was up until <a href=""http://www.youtube.com/watch?v=pRpeEdMmmQ0&amp;t=1m00s"">1:00</a> am this passed Saturday  morning fighting for our Constitution buy postponing the vote until this week. Our Constitution Matters To All Of US, Help Rand Protect It by joining the fright for it.﻿"
+test,youtube_test_110,ham,ham,0.971488,0.028512,Waka waka﻿
+test,youtube_test_111,ham,ham,0.935016,0.064984,this song is racist
+test,youtube_test_112,ham,ham,0.953628,0.046372,WOw
+test,youtube_test_113,ham,ham,0.972112,0.027888,the best!
+test,youtube_test_114,ham,ham,0.971488,0.028512,Shakira﻿
+test,youtube_test_115,ham,ham,0.971488,0.028512,Waka waka
+test,youtube_test_116,ham,ham,0.971886,0.028114,Shakira - Waka Waka <br />LOVE THIS SONG!!!!!!!!!!!!!!!﻿
+test,youtube_test_117,spam,ham,0.996513,0.003487,"Hello everyone my name&#39;s Anderson and i&#39;m a singer. not expecting to buy subscribers with words BUT to gain them with my voice. I might not be the best but my voice is different (in a good way) and i&#39;ll work harder than anyone out there to get better, &#39;cuz &quot;yeah&quot; i have a dream  a HUGE one, (who doesn&#39;t?) so please take 3 minutes of your time to check out my covers. Give me a chance you won&#39;t regret it If you feel like subscribing that&#39;d be awesome and it&#39;d mean the world to me THANK YOU SO MUCH"
+test,youtube_test_118,ham,ham,0.980078,0.019922,I don&#39;t think this song will ever get old ﻿
+test,youtube_test_119,ham,ham,0.965139,0.034861,Youtube comments be like<br />This is so 5 years ago. ﻿
+test,youtube_test_120,spam,ham,0.991980,0.008020,"Hey, I am doing the Forty Hour famine so I&#39;ll be giving up on food and social working for 40 hours. I&#39;m doing this to raise money for African people who can&#39;t experience the luxuries that we can. So can you donate to give them a chance?  Any amount would do :)  Click on the link and donate h t t p : / / 4 0 h f . c o m . a u / A n t h o n y L a m Thanks :)"
+test,youtube_test_121,spam,ham,0.969219,0.030781,"You guys should check out this EXTRAORDINARY website called ZONEPA.COM . You can make money online and start working from home today as I am! I am making over $3,000+ per month at ZONEPA.COM ! Visit Zonepa.com and check it out! The plausible summer submits the behavior. When does the grass check the peaceful seat? The country strategizes the edge."
+test,youtube_test_122,ham,ham,0.993939,0.006061,im still watching in 2015﻿
+test,youtube_test_123,ham,ham,0.971488,0.028512,Shakira :-*
+test,youtube_test_124,ham,ham,0.971488,0.028512,waka waka﻿
+test,youtube_test_125,ham,ham,0.984143,0.015857,Waka best one﻿
+test,youtube_test_126,spam,ham,0.958135,0.041865,I love this!!!!! This is one of my fave songs now and I just subscribed :) :) :)
+test,youtube_test_127,ham,ham,0.963372,0.036628,The best world cup song ever!!!!﻿
+test,youtube_test_128,ham,ham,0.991122,0.008878,it pisses me off a bit that blank space has more views (868 mio) than this. meh ﻿
+test,youtube_test_129,ham,ham,0.984180,0.015820,well done shakira
+test,youtube_test_130,ham,ham,0.963200,0.036800,SHAKIRA SONG WAKA WAKA﻿
+test,youtube_test_131,spam,ham,0.999471,0.000529,PLEASSSSSSSSSSSSSSSS SUBSCRIBEEEEEEEEEE MY CHANNNNNNELLL PLZZ﻿
+test,youtube_test_132,ham,ham,0.977122,0.022878,nice song﻿
+test,youtube_test_133,spam,ham,0.918946,0.081054,"Definitley the song for 2010 when im not listening to gypsy SHAKIRA ROCKS<br /><span class=""proflinkWrapper""><span class=""proflinkPrefix"">+</span><a class=""proflink"" href=""https://plus.google.com/101721377578919894134"" oid=""101721377578919894134"">shakiraVEVO</a></span>﻿"
+test,youtube_test_134,ham,ham,0.973359,0.026641,Whose who are watching this in 2015.  LIKE!﻿
+test,youtube_test_135,spam,ham,0.945298,0.054702,"I absolutely adore watching football plus I’ve started earning income with out risk from claiming bonus deals. It’s a weird technique where you put money on something with one bookmakers and put money against it on Betfair. You acquire the bonus as income . A lad named Jim Vanstone is selecting the wagers free on his website Vanstone Secrets (Google it!). I have generated about 600 quid so far. And it’s free. I assume the bookmakers pay him to get new men and women, but it succeeds."
+test,youtube_test_136,spam,ham,0.966054,0.033946,"You guys should check out this EXTRAORDINARY website called FIREPA.COM .   You can make money online and start working from home today as I am!   I am making over $3,000+ per month at FIREPA.COM !   Visit FIREPA.COM and check it out!   Lake   . Duzafizz . Singlewave . Spourmo . Burder . Colorful . Claster . Incandescent . Ambitious . Winooze . Absorbing . Macabre . Crestboot . Boxium . Womanly . Tan . Ybuwyn . Forgetful . Pepelexa . Zealous"
+test,youtube_test_137,spam,ham,0.992831,0.007169,"Subscribe me, I will? subscribe you back!!!"
+test,youtube_test_138,ham,ham,0.976270,0.023730,beautiful﻿
+test,youtube_test_139,spam,ham,0.971488,0.028512,adf.ly / KlD3Y
+test,youtube_test_140,spam,ham,0.977701,0.022299,"Hey youtubers... I really appreciate all of you who took the time, to read this, I am just a 19 year old boy who wants to be a successful musician in the music world. I dont have any money to advertise my channel, If you could just visit my channel, comment on my video or subscribe, that would be great.... It will only be few seconds of your life..... Thank u to all the people who just gave me a chance l really appreciate it  "
+test,youtube_test_141,ham,ham,0.971488,0.028512,Shakira :-*
+test,youtube_test_142,spam,ham,0.948165,0.051835,Please check out and send to others Freedom and Justice are on the line!  Please Google:   Steven L. Reed Case Lands in Supreme Court---thanks!
+test,youtube_test_143,ham,ham,0.990728,0.009272,I love  Shakira !!!!!! ❤🎵🎶🎼🎸﻿
+test,youtube_test_144,spam,ham,0.987537,0.012463,"Hello everyone, It Is not my intention to spam and am truly sorry If anyone Is annoyed by this but just please hear me out.  I am a rapper, singer, music producer and a song writer and have been making music for a while now, eight years to be exact.  I enjoy making all types of music that anyone can listen to, doesn&#39;t have me talking about killing anyone and most importantly, focuses on the quality of the music.  Please check out my page, It&#39;s only a click away.  Thank you and have a nice day :)"
+test,youtube_test_145,ham,ham,0.964541,0.035459,Wow...5 years<br />﻿
+test,youtube_test_146,ham,ham,0.994040,0.005960,she is beautiful but it is not American!﻿
+test,youtube_test_147,ham,ham,0.979699,0.020301,Good song:-)﻿
+test,youtube_test_148,spam,ham,0.837501,0.162499,Check out this video on YouTube: ﻿
+test,youtube_test_149,ham,ham,0.983511,0.016489,She is perfect
+test,youtube_test_150,ham,ham,0.995799,0.004201,so beutiful
+test,youtube_test_151,ham,ham,0.977026,0.022974,"Very pleasant to hear, haha, good.﻿"
+test,youtube_test_152,ham,ham,0.994804,0.005196,Watching in 2015﻿
+test,youtube_test_153,spam,ham,0.987200,0.012800,"Hello everyone :) I know most of you probably pass up these kind of comments, but for those who are still reading this, thanks! I don’t have any money for advertisements, no chance of getting heard, nothing... If this comes off as spam, sorry. I am a video animator, just trying to make it up into the video animation industry. Please give me the chance to prove myself to you. Please visit my channel, subscribe if you like and thumb this comment up, so everyone can see! Thank You! "
+test,youtube_test_154,ham,ham,0.988005,0.011995,Shakira is my favourite singer. Wooooo﻿
+test,youtube_test_155,spam,ham,0.984836,0.015164,Top three Shakira songs (my choice) <br /><br />1- Waka Waka (it&#39;s time for Africa)<br /><br />2- Can&#39;t remember to forget you <br /><br />3- Empire<br /><br />Like this comment if u like Shakira ﻿
+test,youtube_test_156,ham,ham,0.997294,0.002706,I remember that torunament like it was today.﻿
+test,youtube_test_157,spam,ham,0.882134,0.117866,"Stop Wasting Up Your Time and  Get Paid To Mess Around On Facebook And Twitter!  GET PAID UPTO $25 to $35 AN HOUR... Only at 4NetJobs.com  Work from the Comfort of your Home... We are Currently Hiring People from all Over the World,  For a Wide Range of Social Media Jobs on Sites such as Facebook,Twitter and YouTube.  You don&#39;t Need any Prior Skills or Experience and You can Begin Work Immediately!  You Can Easily Make $4000 to $5000+ Monthly Income…Only at 4NetJobs.com"
+test,youtube_test_158,ham,ham,0.976270,0.023730,BEAUTIFUL
+test,youtube_test_159,spam,ham,0.966671,0.033329,WAYS TO MAKE MONEY 50k Per Month Search google Now &gt;&gt; 9nl.me/make-money-without-investment-1
+test,youtube_test_160,spam,ham,0.979157,0.020843,do you want to make some easy money? check out my page tvcmcadavid.weebly . com dont miss out on this opportunity give thumbs up i would  apprecitate it.
+test,youtube_test_161,ham,ham,0.977122,0.022878,nice song﻿
+test,youtube_test_162,spam,ham,0.974971,0.025029,"You guys should check out this EXTRAORDINARY website called ZONEPA.COM . You can make money online and start working from home today as I am! I am making over $3,000+ per month at ZONEPA.COM ! Visit Zonepa.com and check it out! The meat discusss the successful memory. How does the peaceful unit arbitrate the guide? The addition designs the worried loss."
+test,youtube_test_163,ham,ham,0.993006,0.006994,She&#39;s such an awesome entertainer. And pretty too! &lt;3 Shakira!﻿
+test,youtube_test_164,ham,ham,0.966952,0.033048,Lip synch is terrible﻿
+test,youtube_test_165,spam,ham,0.981708,0.018292,How To Make A Lot Of Money Fast
+test,youtube_test_166,ham,ham,0.943296,0.056704,Love this song! My soccer team made a cd for our couch with this song on it!﻿
+test,youtube_test_167,spam,ham,0.912509,0.087491,check out my new video
+test,youtube_test_168,ham,ham,0.991939,0.008061,5 years later i still love this song <br />~Axy665﻿
+test,youtube_test_169,spam,ham,0.955321,0.044679,Hi. Check out and share our songs.
+test,youtube_test_170,spam,ham,0.989969,0.010031,"Hey, hit this shit up while yall can, they killed the versace remix. Just type in CGE &quot;Versace Freestyle (Get Money)&quot; Shot by Ja-Wan Gardner and help them reach 1 million views."
+test,youtube_test_171,ham,ham,0.987427,0.012573,I like
+test,youtube_test_172,spam,ham,0.982025,0.017975,"Hey Music Fans I really appreciate all of you who take time to read this, and check my music out! I&#39;m just a 15 year old boy DREAMING of being a successful MUSICIAN in the music world. I do lots of covers, and piano covers. But I dont have money to advertise. A simple thumbs up to my comment, a comment on my videos or a SUBSCRIPTION would be a step forward! It will only be a few seconds of your life that u won&#39;t regret!!! Thank u to all the people who just give me a chance it means a lot! :)"
+test,youtube_test_173,ham,ham,0.984981,0.015019,I liked<br />﻿
+test,youtube_test_174,spam,ham,0.580084,0.419916,"New way to make money easily and spending 20 minutes daily --&gt; <a href=""https://www.paidverts.com/ref/Marius1533"">https://www.paidverts.com/ref/Marius1533</a>﻿"
+test,youtube_test_175,ham,ham,0.963113,0.036887,Your a fucking bitch
+test,youtube_test_176,spam,ham,0.970105,0.029895,please visit my channel﻿
+test,youtube_test_177,spam,ham,0.971732,0.028268,hahahahah ♥♥♥♥ :D like vines ?  Subscribe to me for daily vines
+test,youtube_test_178,ham,ham,0.987427,0.012573,Like﻿
+test,youtube_test_179,ham,ham,0.967879,0.032121,I swear Shakira keeps getting more and more gorgeous! She definitely looks more gorgeous with her hair this way than super curly.﻿
+test,youtube_test_180,spam,ham,0.837501,0.162499,Check out this video on YouTube:﻿
+test,youtube_test_181,spam,ham,0.974180,0.025820,"Hi -this is Johnny: 1. If You already know my music - thumb this up, because You found it this way, too. 2. If You want to hear original songs completely made by 1 person, continue reading:  I sing, write original music+lyrics &amp; play guitar, bass, drums &amp; keyboards. I&#39;m a 1-man-band. My music is completely independent &amp; 100% listener-supported. If You want to hear it &amp; if You&#39;re willing to help record new album - click on my name/picture.  Thank You &amp; enjoy the music - wish You awesome day!"
+test,youtube_test_182,spam,ham,0.926420,0.073580,Please visit this Website: oldchat.tk
+test,youtube_test_183,ham,ham,0.971488,0.028512,waka waka:-):-):-)﻿
+test,youtube_test_184,spam,ham,0.982467,0.017533,"Believe that Jesus Christ is your savior for all your sins. If you truly believe in Jesus Christ to be your savior for all your sins then you will go to Heaven. If you believe in Jesus Christ then you are saved and you are in salvation and you have gained God’s righteousness. It matters not how much you have sinned in the past, in the present and especially in the future. Believe that Jesus Christ is your savior and you will go to Heaven forever and that is the whole truth. Spread the truth. "
+test,youtube_test_185,spam,ham,0.923456,0.076544,Waka Waka!:D   Check out my new HALLOWEEN VIDEO!:)
+test,youtube_test_186,spam,ham,0.992831,0.007169,"Subscribe me, I will? subscribe you back!!!"
+test,youtube_test_187,spam,ham,0.956841,0.043159,&quot;HELP THE HUMANITY WITH YOUR SIGN IN TO THIS LINK WITH YOUR WHOLEHEARTED SUPPORT IF YOU SAY &quot;NO&quot; TO DISCRIMINATION. “UNITED WE STAND “  WE WILL BRING THE CHANGE TOGETHER.  IMPOSSIBLE ITSELF SAYS I  M  POSSIBLE&quot;  YOU ARE THE WINNERS OF MY SUCCESS!CHEERS TO ALL MY LOVING BROTHERS AND SISTERS !  PLEASE SHARE THIS LINK ON FACEBOOK TO SUPPORT AGAINST DISCRIMINATION.  tinyurl(dot)com(slash)mxh2y77  FEAR NONE BUT GOD !!!
+test,youtube_test_188,spam,ham,0.979221,0.020779,"Hey Music Fans I really appreciate any of you who will take the time to read this, and check my music out! I&#39;m just a 15 year old boy DREAMING of being a successful MUSICIAN in the music world. I do lots of covers, and piano covers. But I don&#39;t have money to advertise. A simple thumbs up to my comment, a comment on my videos or a SUBSCRIPTION would be a step forward! It will only be a few seconds of your life that you won&#39;t regret!!! Thank u to all the people who just give me a chance! :) "
+test,youtube_test_189,spam,ham,0.974793,0.025207,"Nice to meet You - this is Johnny: 1. If You already know my music - thumb this up, because You found it this way, too. 2. If You want to hear original songs completely made by 1 person, continue reading:  I sing, write original music+lyrics &amp; play guitar, bass, drums &amp; keyboards. I&#39;m a 1-man-band. My music is completely independent &amp; 100% listener-supported. If You want to hear it &amp; if You&#39;re willing to help record new album - click on my name/picture.  Enjoy the music - wish You awesome day!"
+test,youtube_test_190,ham,ham,0.990178,0.009822,Good times ...﻿
+test,youtube_test_191,ham,ham,0.993273,0.006727,"Shakira you are so beautiful. You are lovely, lively.. We love you.﻿"
+test,youtube_test_192,ham,ham,0.991106,0.008894,It was  cool   the best   song ever  ﻿
+test,youtube_test_193,ham,ham,0.996354,0.003646,i like and love so much people all friends..... I love Shakira ^^
+test,youtube_test_194,ham,ham,0.992187,0.007813,Nice vídeo shakira good﻿
+test,youtube_test_195,spam,ham,0.864781,0.135219,******* Facebook is LAME and so 2004! Check out ------------ swagFriends com Make thousands of cool new friends everyday! Join this new movement!
+test,youtube_test_196,ham,ham,0.965627,0.034373,best song eva
+test,youtube_test_197,ham,ham,0.990728,0.009272,love Shakira!﻿
+test,youtube_test_198,spam,ham,0.977701,0.022299,"Hey youtubers... I really appreciate all of you who took the time, to read this, I am just a 19 year old boy who wants to be a successful musician in the music world. I dont have any money to advertise my channel, If you could just visit my channel, comment on my video or subscribe, that would be great.... It will only be few seconds of your life..... Thank u to all the people who just gave me a chance l really appreciate it  "
+test,youtube_test_199,ham,ham,0.759966,0.240034,How could 108k people dislike this song or video﻿
+test,youtube_test_200,spam,ham,0.955835,0.044165,Hi.. Everyone.. If anyone after real online work. I can help u. Earn lots of money. It&#39;s fun. It&#39;s real and affiliated company.. U not think u r working. It&#39;s easy and enjoyable. For more info contact me .. Neeru105@ gmail.com
+test,youtube_test_201,ham,ham,0.995136,0.004864,I love you﻿
+test,youtube_test_202,spam,ham,0.985896,0.014104,Love itt and ppl check out my channel!!!
+test,youtube_test_203,ham,ham,0.976270,0.023730,beautiful
+test,youtube_test_204,spam,ham,0.951490,0.048510,"Part 2. Holy Mary, pray for us Holy Mother of God, pray for us Holy Virgin of virgins, pray for us Mother of Christ, pray for us Mother of divine grace, pray for us Mother most pure, pray for us Mother most chaste, pray for us Mother inviolate, pray for us Mother undefiled, pray for us Mother most amiable, pray for us Mother most admirable, pray for us Mother of good counsel, pray for us Mother of our Creator, pray for us Mother of our Redeemer, pray for us "
+test,youtube_test_205,ham,ham,0.967679,0.032321,"Why there are so many dislikes. This song is so... awesome. It sounds like we MUST STOP BE RACISTS!!! If I could, I would like it 1,000,000,000 times!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!﻿"
+test,youtube_test_206,ham,ham,0.971488,0.028512,Shakira :-*
+test,youtube_test_207,spam,ham,0.973977,0.026023,CHECK OUT THE DUBSTEP VERSION
+test,youtube_test_208,ham,ham,0.990728,0.009272,love!!!!﻿
+test,youtube_test_209,spam,ham,0.926420,0.073580,Please visit this Website: oldchat.tk
+test,youtube_test_210,spam,ham,0.965539,0.034461,"Hi there, have you heard about DribbleProShot? Just do a search on Google. On their web site you can watch a smart free video featuring the best way to significantly boost your football aka soccer skills in no time... It turned Nick into a much better football or soccer player...His team mates were definitily amazed! I hope it will help you also..."
+test,youtube_test_211,spam,ham,0.992356,0.007644,SO THEN HOW ARE YOU GOING TO CALL YOURSELF A INSTRUMENTAL SONGWRITER IF THERES NO SINGING THERES NO SONG TO WRITE!?!?! LOL.   YOU GOT ALOT TO LEARN KID BUT HEY DON&#39;T FORGET TO SUBSCRIBE!
+test,youtube_test_212,ham,ham,0.980005,0.019995,best song in world﻿
+test,youtube_test_213,spam,ham,0.974786,0.025214,"You guys should check out this EXTRAORDINARY website called ZONEPA.COM .   You can make money online and start working from home today as I am!   I am making over $3,000+ per month at ZONEPA.COM !   Visit Zonepa.com and check it out!  Why does the statement conciliate the acidic stretch? The earth recognizes the money. When does the numberless number transport the trade?"
+test,youtube_test_214,spam,ham,0.970968,0.029032,i can to make money
+test,youtube_test_215,ham,ham,0.977122,0.022878,Nice song ^_^
+test,youtube_test_216,spam,ham,0.985689,0.014311,I really ask nicely to view my vids:) I subscribe back..
+test,youtube_test_217,spam,ham,0.971488,0.028512,adf.ly /KlD3Y
+test,youtube_test_218,ham,ham,0.994751,0.005249,like me﻿
+test,youtube_test_219,ham,ham,0.988872,0.011128,this song always gives me chills! :)
+test,youtube_test_220,ham,ham,0.971886,0.028114,I love this song
+test,youtube_test_221,spam,ham,0.972351,0.027649,and how many subscribers compared to her over a million
+test,youtube_test_222,ham,ham,0.995136,0.004864,Love you shkira﻿
+test,youtube_test_223,ham,ham,0.994457,0.005543,Love it!!!!!!!!!!!!!!!!💜﻿
+test,youtube_test_224,ham,ham,0.977533,0.022467,"I want to see Shakira, not football :)"
+test,youtube_test_225,spam,ham,0.984958,0.015042,HI! CHECK OUT OUR AWESOME COVERS! AND SAY WHAT YOU THINK!
+test,youtube_test_226,ham,ham,0.991667,0.008333,Lamest World Cup song ever! This time FOR Africa? You mean IN Africa. It wasn&#39;t a Live Aid event or something. She made it seem like a charity case for them instead of a proud moment. Where was Ricky Martin when you needed him! SMH﻿
+test,youtube_test_227,spam,ham,0.899510,0.100490,"  Haha , Miley Cyrus has done it once again  Today someone leeched a porno video with her on a celeb site   I believe the website link is : miley-celeb-news.co.uk in case you want to view it.... "
+test,youtube_test_228,ham,ham,0.979611,0.020389,I love song ﻿
+test,youtube_test_229,spam,ham,0.930221,0.069779,"see this<br /><a href=""http://adf.ly"">http://adf.ly</a> /1HmVtX﻿"
+test,youtube_test_230,spam,ham,0.937513,0.062487,"Could you please check out my covers on my channel? I do covers like Adele, Kodaline, Imagine Dragons...and more. Please if you could spare a few minutes,  could you have a listen to one or two of my covers , Feel free to comment and subscribe :) Thank you! "
+test,youtube_test_231,ham,ham,0.995799,0.004201,so beutiful
+test,youtube_test_232,spam,ham,0.979221,0.020779,"Hey Music Fans I really appreciate any of you who will take the time to read this, and check my music out! I&#39;m just a 15 year old boy DREAMING of being a successful MUSICIAN in the music world. I do lots of covers, and piano covers. But I don&#39;t have money to advertise. A simple thumbs up to my comment, a comment on my videos or a SUBSCRIPTION would be a step forward! It will only be a few seconds of your life that you won&#39;t regret!!! Thank u to all the people who just give me a chance! :) "
+test,youtube_test_233,spam,ham,0.985796,0.014204,"I hope everyone is in good spirits I&#39;m a hard working student who&#39;s also a passionate singer I look foward to the day when I can make my own music to share But for now I&#39;ve just been doing covers. Check out my channel, I&#39;ve done Covers of Miley Cyrus, Imagine Dragons, Lana Del Rey, Drake, Macklemore, Pink and countless others.  Subscribe only if you want to. My goal isn&#39;t to become famous but to  inspire FYI this isn&#39;t spamming, everyone has a right to freedom of speech. Thanks "
+test,youtube_test_234,spam,ham,0.990515,0.009485,How did you know that people makes another account just for subscribing itself and liking??? :)
+test,youtube_test_235,spam,ham,0.864781,0.135219,******* Facebook is LAME and so 2004! Check out ------------ swagFriends com Make thousands of cool new friends everyday! Join this new movement!
+test,youtube_test_236,spam,ham,0.966566,0.033434,"PLEASE CHECK OUT THIS VIDEO CALLED &quot;WE LOVE MIND MASTER IT&quot;, THANK U :)"
+test,youtube_test_237,spam,ham,0.946547,0.053453,Check out this playlist on YouTube:﻿
+test,youtube_test_238,ham,ham,0.994189,0.005811,I love this song so much &lt;3<br />Keep em&#39; coming!﻿
+test,youtube_test_239,ham,ham,0.992021,0.007979,Love this song so much! One of my faves! Xxx﻿
+test,youtube_test_240,spam,ham,0.946547,0.053453,Check out this playlist on YouTube:﻿
+test,youtube_test_241,ham,ham,0.967715,0.032285,fave song﻿
+test,youtube_test_242,spam,ham,0.981545,0.018455,CHECK OUT partyman318 FR GOOD TUNEZ!! :D
+test,youtube_test_243,spam,ham,0.914664,0.085336,"I really love watching football and also I’ve started off making income with out financial risk from acquiring bonus deals. It’s this weird technique where you wager on something with one bookmakers and bet against it on Betfair. You secure the bonus as income . A chap named Jim Vanstone is finding the wagers free on his own website Vanstone Secrets (Google it!). I’ve made about 500 quid thus far. And it is cost-free. I guess the bookies pay him to obtain new consumers, yet this actually works."
+test,youtube_test_244,spam,ham,0.976748,0.023252,Subscribe to my channel :)  &lt;3
+test,youtube_test_245,spam,ham,0.986850,0.013150,Pleas subscribe my channel﻿
+test,youtube_test_246,ham,ham,0.954960,0.045040,The best FIFA world cup song for sure.﻿
+test,youtube_test_247,spam,ham,0.979757,0.020243,hey you ! check out the channel of Alvar Lake !!
+test,youtube_test_248,spam,ham,0.945795,0.054205,"Hello Guys...I Found a Way to Make Money Online You Can Get Paid To Mess Around On Facebook And Twitter! GET PAID UPTO $25 to $35 AN HOUR...Only at 4NetJobs.com Work from the Comfort of your Home... They are Currently Hiring People from all Over the World, For a Wide Range of Social Media Jobs on Sites such as Facebook,Twitter and YouTube You don&#39;t Need any Prior Skills or Experience and You can Begin Work Immediately! You Can Easily Make $4000 to $5000+ Monthly Income…Only at 4NetJobs.com"
+test,youtube_test_249,ham,ham,0.981233,0.018767,Beautiful song beautiful girl it works

@@ -1,0 +1,12 @@
+﻿lf_name,train_votes,train_ham_votes,train_spam_votes,train_coverage,train_conflict_rate,valid_votes,valid_accuracy,test_votes,test_accuracy
+lf_self_promotion,0,0,0,0.000000,0.000000,0,,0,
+lf_promotional_link,50,0,50,0.010939,0.000000,4,1.000000,10,1.000000
+lf_money_offer,26,0,26,0.005688,0.000000,5,1.000000,4,0.750000
+lf_video_opinion,53,53,0,0.011595,0.000000,7,1.000000,5,1.000000
+lf_view_discussion,8,8,0,0.001750,0.000000,4,1.000000,2,0.000000
+lf_personal_reaction,89,89,0,0.019471,0.000000,3,1.000000,5,1.000000
+lf_check_out_content_promo,0,0,0,0.000000,0.000000,1,1.000000,0,
+lf_social_follow_request,1,0,1,0.000219,0.000000,0,,0,
+lf_price_product_listing,3,0,3,0.000656,0.000000,0,,0,
+lf_youtube_link_promo,0,0,0,0.000000,0.000000,0,,0,
+lf_affective_reaction_ham,111,111,0,0.024284,0.000000,11,1.000000,10,1.000000

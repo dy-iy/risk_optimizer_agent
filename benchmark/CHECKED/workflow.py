@@ -8,6 +8,7 @@ import json
 from math import isfinite
 from pathlib import Path
 import re
+import shutil
 import sys
 from typing import TypedDict
 from uuid import uuid4
@@ -23,7 +24,10 @@ if __package__:
     from .tools.impact import AGGREGATORS, record_impact, show_impact
     from .tools.llm import LLMAPIError, LLMResponseError, call_llm, check_config, show_token_summary
     from .tools.patcher import merge_functions, patch, validate_changes
-    from .tools.records import save_error, show_result, update_iterations, write_changes
+    from .tools.records import (
+        WorkflowTiming, is_completed_version, purge_version_tokens,
+        save_error, show_result, update_iterations, write_changes, write_test_report,
+    )
     from .tools.runner import run_version
 else:
     from tools.analyzer import AnalyzerResponseError, analyze
@@ -32,7 +36,10 @@ else:
     from tools.impact import AGGREGATORS, record_impact, show_impact
     from tools.llm import LLMAPIError, LLMResponseError, call_llm, check_config, show_token_summary
     from tools.patcher import merge_functions, patch, validate_changes
-    from tools.records import save_error, show_result, update_iterations, write_changes
+    from tools.records import (
+        WorkflowTiming, is_completed_version, purge_version_tokens,
+        save_error, show_result, update_iterations, write_changes, write_test_report,
+    )
     from tools.runner import run_version
 
 
@@ -56,6 +63,7 @@ class WorkflowState(TypedDict, total=False):
     folder: Path
     settings: WorkflowConfig
     run_id: str
+    timing: WorkflowTiming
     rounds: int
     round_index: int
     current_version: str
@@ -76,11 +84,17 @@ class WorkflowState(TypedDict, total=False):
 
 
 def evaluate_initial(state: WorkflowState):
+    timing = state.get("timing")
+    if timing is not None:
+        timing.start_stage("起点评估", state["current_version"])
     print(f"\n评价起点 {state['current_version']}", flush=True)
     current = run_version(state["folder"], state["current_version"])
     for item in current["aggregators"].values():
         update_iterations(state["folder"], item["metrics"])
         show_result(item["metrics"])
+    if timing is not None:
+        timing.finish_stage()
+    write_test_report(state["folder"])
     return {"current": current}
 
 
@@ -88,9 +102,21 @@ def prepare_iteration(state: WorkflowState):
     folder, settings = state["folder"], state["settings"]
     current_version = state["current_version"]
     versions = folder / "versions"
-    latest_number = max(int(path.name[1:]) for path in versions.iterdir()
-                        if re.fullmatch(r"v[1-9]\d*", path.name))
+    completed_numbers = [
+        int(path.name[1:]) for path in versions.iterdir()
+        if is_completed_version(path)
+    ]
+    latest_number = max([int(current_version[1:]), *completed_numbers])
     next_version = f"v{latest_number + 1}"
+    candidate_dir = versions / next_version
+    if candidate_dir.exists():
+        if is_completed_version(candidate_dir):
+            raise RuntimeError(f"目标版本 {next_version} 已存在且已完成评估，拒绝覆盖。")
+        print(f"\n清理未完成的旧候选 {next_version}，重新从 {current_version} 迭代。", flush=True)
+        shutil.rmtree(candidate_dir)
+        purge_version_tokens(folder, next_version)
+    if (timing := state.get("timing")) is not None:
+        timing.start_stage("迭代", next_version)
     round_index = state["round_index"] + 1
     print(f"\n第 {round_index}/{state['rounds']} 轮：{current_version} → {next_version}", flush=True)
     with (folder / "versions" / current_version / "lfs.py").open(encoding="utf-8", newline="") as stream:
@@ -100,7 +126,6 @@ def prepare_iteration(state: WorkflowState):
                               settings.max_examples_per_group, settings.feedback_seed)
     if state["rejected_candidates"]:
         feedback["rejected_candidates"] = state["rejected_candidates"]
-    candidate_dir = versions / next_version
     candidate_dir.mkdir()
     output = candidate_dir / "results"
     output.mkdir()
@@ -120,7 +145,11 @@ def analyze_plan(state: WorkflowState):
     stage = "Analyzer" if attempt == 1 else "Analyzer 修复"
     raw_name = "analysis_raw.txt" if attempt == 1 else "analysis_repair_raw.txt"
     output = folder / "versions" / state["next_version"] / "results"
-    ask = partial(call_llm, version_name=state["next_version"], folder=folder, run_id=state["run_id"], stage=stage)
+    timing = state.get("timing")
+    ask = partial(
+        call_llm, version_name=state["next_version"], folder=folder, run_id=state["run_id"], stage=stage,
+        on_retry_overhead=timing.exclude_elapsed if timing is not None else None,
+    )
     try:
         print(f"{stage} 分析中……", flush=True)
         analysis = analyze(
@@ -128,13 +157,16 @@ def analyze_plan(state: WorkflowState):
             on_response=partial((output / raw_name).write_text, encoding="utf-8"),
             previous_response=state["analysis_response"], error=state["analysis_error"],
         )
-    except (json.JSONDecodeError, AnalyzerResponseError) as error:
+    except (json.JSONDecodeError, AnalyzerResponseError, LLMResponseError) as error:
         if isinstance(error, AnalyzerResponseError):
             previous_response = error.raw_response
             invalid_name = "analysis_invalid.json" if attempt == 1 else "analysis_repair_invalid.json"
             (output / invalid_name).write_text(
                 json.dumps(error.parsed_response, ensure_ascii=False, indent=2) + "\n", encoding="utf-8"
             )
+        elif isinstance(error, LLMResponseError):
+            previous_response = error.content or "(空回复)"
+            (output / raw_name).write_text(error.content, encoding="utf-8")
         else:
             previous_response = error.doc
         save_error(output, stage, error, attempt)
@@ -144,8 +176,6 @@ def analyze_plan(state: WorkflowState):
         return {"analysis_attempt": attempt, "analysis_response": previous_response,
                 "analysis_error": f"{type(error).__name__}: {error}"}
     except Exception as error:
-        if isinstance(error, LLMResponseError):
-            (output / raw_name).write_text(error.content, encoding="utf-8")
         save_error(output, stage, error, attempt)
         raise
     action_name = {"add": "新增", "modify": "修改", "delete": "删除"}[analysis["action"]]
@@ -180,7 +210,11 @@ def patch_candidate(state: WorkflowState):
     stage = "Patcher" if attempt == 1 else "Patcher 修复"
     raw_name = "patcher_raw.txt" if attempt == 1 else "patcher_repair_raw.txt"
     output = state["folder"] / "versions" / state["next_version"] / "results"
-    ask = partial(call_llm, version_name=state["next_version"], folder=state["folder"], run_id=state["run_id"], stage=stage)
+    timing = state.get("timing")
+    ask = partial(
+        call_llm, version_name=state["next_version"], folder=state["folder"], run_id=state["run_id"], stage=stage,
+        on_retry_overhead=timing.exclude_elapsed if timing is not None else None,
+    )
     functions_code = state["functions_code"]
     try:
         print("本地删除目标 LF……" if analysis["action"] == "delete" else f"{stage} 生成目标函数中……", flush=True)
@@ -253,6 +287,9 @@ def persist_iteration(state: WorkflowState):
     status = "接受" if accepted else "拒绝"
     print(f"{status} {state['next_version']}：{acceptance_aggregator} 验证集 ΔQ={float(gain):+.6f}，"
           f"要求严格大于 {epsilon:g}。", flush=True)
+    if (timing := state.get("timing")) is not None:
+        timing.finish_stage()
+    write_test_report(folder)
     if accepted:
         return {"current_version": state["next_version"], "current": result, "rejected_candidates": []}
     rejection = {
@@ -312,15 +349,30 @@ def run_iterations(folder, current_version, rounds, *, config=None):
     if rounds:
         check_config(folder)
     run_id = datetime.now(timezone(timedelta(hours=8))).strftime("%Y%m%d-%H%M%S") + "-" + uuid4().hex[:8]
+    timing = WorkflowTiming(folder, run_id, current_version)
     state: WorkflowState = {
         "folder": folder, "settings": config if config is not None else WorkflowConfig(),
-        "run_id": run_id, "rounds": rounds, "round_index": 0, "current_version": current_version,
+        "run_id": run_id, "timing": timing, "rounds": rounds, "round_index": 0, "current_version": current_version,
         "rejected_candidates": [],
     }
+    status = "失败"
     try:
         # 上限随轮数增长，覆盖每轮两次分析、两次修改/评价及保存，避免默认 25 步提前中断。
         result = build_workflow().invoke(state, {"recursion_limit": max(25, 10 * rounds + 5)})
         print(f"\n完成：保留版本 {result['current_version']}，评估 {result['round_index']}/{rounds} 个候选。", flush=True)
+        status = "完成"
         return result["current"]
+    except KeyboardInterrupt:
+        status = "中断"
+        raise
     finally:
-        show_token_summary(folder, run_id)
+        try:
+            timing.finish_run(status)
+            if timing.aborted_version and not is_completed_version(folder / "versions" / timing.aborted_version):
+                purge_version_tokens(folder, timing.aborted_version)
+            write_test_report(folder)
+            show_token_summary(folder, run_id)
+        except (OSError, ValueError) as error:
+            if status == "完成":
+                raise
+            print(f"保存运行统计失败：{error}", file=sys.stderr, flush=True)

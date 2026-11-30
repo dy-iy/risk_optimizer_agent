@@ -1,0 +1,62 @@
+{
+  "dataset": "Youtube_Collusion_Scam",
+  "scheme": "low_resource_dev_200_stratified_nested_seed42",
+  "n_samples": 2095,
+  "counts": {
+    "train": 1256,
+    "valid": 200,
+    "test": 639
+  },
+  "video_counts": {
+    "train": 66,
+    "valid": 13,
+    "test": 30
+  },
+  "csv_filenames": {
+    "train": "train.csv",
+    "valid": "validation.csv",
+    "test": "test.csv"
+  },
+  "csv_sha256": {
+    "train": "eaa3df77fde1bc5f161f34884f69732f579886333619c7cf001eb5a46cfa71f7",
+    "valid": "2f58cf79616e43b21d5f49060a2fd0eebab4dca3dea9f182c97380b0b107d3b5",
+    "test": "14623d89e761965d0c4c231ac882561a62f0e6e6267fc3dc71ed3d525e7879ea"
+  },
+  "csv_schema": [
+    "id",
+    "youtube_code",
+    "text",
+    "label"
+  ],
+  "label_mapping": {
+    "0": "no collusion scam",
+    "1": "collusion scam"
+  },
+  "class_counts": {
+    "train": {
+      "0": 708,
+      "1": 548
+    },
+    "valid": {
+      "0": 112,
+      "1": 88
+    },
+    "test": {
+      "0": 355,
+      "1": 284
+    }
+  },
+  "low_resource_dev": {
+    "dev_size": 200,
+    "source_dev_size": 308,
+    "source_valid_csv_sha256": "acc832c1abd681904c656be2e748441c2f927d87ba856d9b235d371b7ef2f947",
+    "sampling_method": "nested_stratified",
+    "seed": 42,
+    "nested_budgets": [
+      50,
+      100,
+      200
+    ],
+    "preserve_relative_order": true
+  }
+}

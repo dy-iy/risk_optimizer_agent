@@ -72,7 +72,7 @@ python -B benchmark/IMDb/picture/plot_metrics.py
 python -B benchmark/IMDb/tools/train_logistic.py --version v1
 ```
 
-`runner.py` 更新单版结果，`iterations.csv` 由总控更新。影响分析需要两个已评估版本，比较训练和验证集上的投票与预测变化。绘图读取已有评估结果。下游训练使用非弃权训练硬弱标签，验证集用于选参或选择检查点，测试集用于最终评价。
+`runner.py` 更新单版结果，`iterations.csv` 由总控更新。Benchmark 和 Benchmark Rerun 的单版评估会刷新任务目录下的 `report.md`。影响分析需要两个已评估版本，比较训练和验证集上的投票与预测变化。绘图读取已有评估结果。下游训练使用非弃权训练硬弱标签，验证集用于选参或选择检查点，测试集用于最终评价。
 
 对提供 `requirements-bert.txt` 的任务，可先校验训练输入，再用 CUDA 微调。默认读取本地预训练权重，也可用 `--model-path` 指定权重目录，或用 `--allow-download` 下载。
 
@@ -92,8 +92,15 @@ python -B improve/IMDb_improve/tools/train_bert.py --version v1 --device cuda
 | `versions/vN/lfs.py` | 该版本的 LF 源码 |
 | `versions/vN/Snorkel/`、`versions/vN/simple_vote/` | Benchmark 和 Improve 的聚合指标、弱标签、下游模型与影响记录 |
 | `versions/vN/results/` | 共享投票与质量统计、反馈、分析、改动和错误记录。FinNSP 和 Financial PhraseBank 的聚合结果也保存在这里 |
-| `iterations.csv`、`tokens.csv`、`tokens.md` | 版本指标及 API 用量。部分任务另有 `timing.csv` 记录运行耗时 |
+| `iterations.csv` | 各版本和聚合器的评估指标 |
+| 任务目录下的 `report.md` | Benchmark 和 Benchmark Rerun 各版本的状态、测试集效果（覆盖率、Accuracy、Macro-F1）以及本轮与累计的有效 Token 和时间消耗汇总 |
+| `tokens.csv` | Benchmark 和 Benchmark Rerun 的有效 API 调用 Token 用量及单次请求耗时（秒），不记录失败/未知用量 |
+| `timing.csv` | 已完成起点评估、每轮迭代和整次运行的工作流有效耗时（秒），自动扣除 API 重试等待且不记录失败耗时 |
+| `bert_summary.md` | 已完成的 BERT 下游实验汇总 |
+| `versions/vN/<聚合器>/report.md`、`impact.md` | 聚合评估报告和版本影响报告 |
 | [output/](output/) | 汇总图表 |
+
+Benchmark 和 Benchmark Rerun 的逐类指标在 `report.md` 中查看。绘图、影响分析和下游训练读取 `metrics.json`。需要逐样本影响明细时，在 `tools/impact.py` 的命令中加 `--samples`，即可生成 `impact_samples.csv`。部分 Improve 任务的耗时仍可在 `timing.csv` 中查看。
 
 AGnews、IMDb 和 Yelp 的上游标签与规则说明以 `source_notes.txt` 保存，冻结清单中的 `readme.txt` 是这些附件的原始文件名。 [AGnews 来源说明](benchmark/AGnews/raw/source_notes.txt) · [IMDb 来源说明](benchmark/IMDb/raw/source_notes.txt) · [Yelp 来源说明](benchmark/Yelp/raw/source_notes.txt)
 

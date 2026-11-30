@@ -1,0 +1,195 @@
+{
+  "status": "ok",
+  "source": "benchmark/YouTube/versions/v5/lfs.py",
+  "target": "SMS",
+  "aggregator": "Snorkel_valid_prior",
+  "model": "tfidf_logistic_regression",
+  "train": {
+    "total": 4571,
+    "used": 314,
+    "abstained_removed": 4257,
+    "ham": 308,
+    "spam": 6
+  },
+  "config": {
+    "sklearn_version": "1.7.2",
+    "vectorizer": {
+      "analyzer": "word",
+      "ngram_range": [
+        1,
+        2
+      ],
+      "max_features": 100000,
+      "sublinear_tf": true,
+      "vocabulary_size": 6476
+    },
+    "logistic_regression_valid_tuned": {
+      "C": 10.0,
+      "solver": "liblinear",
+      "max_iter": 2000,
+      "random_state": 42,
+      "selection": "target valid spam F1 (benchmark-aligned)"
+    },
+    "logistic_regression_fixed_c1": {
+      "C": 1.0,
+      "solver": "liblinear",
+      "max_iter": 2000,
+      "random_state": 42,
+      "selection": "fixed C=1.0 (strict zero target gold labels)"
+    },
+    "upstream": {
+      "library": "snorkel",
+      "version": "0.10.0",
+      "n_epochs": 500,
+      "seed": 42,
+      "class_balance": [
+        0.872,
+        0.128
+      ],
+      "class_balance_source": "target_valid"
+    }
+  },
+  "tuning": [
+    {
+      "C": 0.1,
+      "valid_spam_f1": 0.0,
+      "valid_macro_f1": 0.4658119658119658,
+      "valid_accuracy": 0.872,
+      "test_spam_f1": 0.0,
+      "test_macro_f1": 0.4640943193997856,
+      "test_accuracy": 0.866
+    },
+    {
+      "C": 1.0,
+      "valid_spam_f1": 0.0,
+      "valid_macro_f1": 0.4658119658119658,
+      "valid_accuracy": 0.872,
+      "test_spam_f1": 0.0,
+      "test_macro_f1": 0.4640943193997856,
+      "test_accuracy": 0.866
+    },
+    {
+      "C": 10.0,
+      "valid_spam_f1": 0.03076923076923077,
+      "valid_macro_f1": 0.48169477581242287,
+      "valid_accuracy": 0.874,
+      "test_spam_f1": 0.029411764705882353,
+      "test_macro_f1": 0.4792981570310528,
+      "test_accuracy": 0.868
+    }
+  ],
+  "valid_tuned": {
+    "C": 10.0,
+    "valid": {
+      "n_samples": 500,
+      "accuracy": 0.874,
+      "ham": {
+        "support": 436,
+        "precision": 0.87374749498998,
+        "recall": 1.0,
+        "f1": 0.932620320855615
+      },
+      "spam": {
+        "support": 64,
+        "precision": 1.0,
+        "recall": 0.015625,
+        "f1": 0.03076923076923077
+      },
+      "macro_f1": 0.48169477581242287,
+      "confusion_matrix": [
+        [
+          436,
+          0
+        ],
+        [
+          63,
+          1
+        ]
+      ]
+    },
+    "test": {
+      "n_samples": 500,
+      "accuracy": 0.868,
+      "ham": {
+        "support": 433,
+        "precision": 0.8677354709418837,
+        "recall": 1.0,
+        "f1": 0.9291845493562232
+      },
+      "spam": {
+        "support": 67,
+        "precision": 1.0,
+        "recall": 0.014925373134328358,
+        "f1": 0.029411764705882353
+      },
+      "macro_f1": 0.4792981570310528,
+      "confusion_matrix": [
+        [
+          433,
+          0
+        ],
+        [
+          66,
+          1
+        ]
+      ]
+    }
+  },
+  "fixed_c1": {
+    "C": 1.0,
+    "valid": {
+      "n_samples": 500,
+      "accuracy": 0.872,
+      "ham": {
+        "support": 436,
+        "precision": 0.872,
+        "recall": 1.0,
+        "f1": 0.9316239316239316
+      },
+      "spam": {
+        "support": 64,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "macro_f1": 0.4658119658119658,
+      "confusion_matrix": [
+        [
+          436,
+          0
+        ],
+        [
+          64,
+          0
+        ]
+      ]
+    },
+    "test": {
+      "n_samples": 500,
+      "accuracy": 0.866,
+      "ham": {
+        "support": 433,
+        "precision": 0.866,
+        "recall": 1.0,
+        "f1": 0.9281886387995713
+      },
+      "spam": {
+        "support": 67,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "macro_f1": 0.4640943193997856,
+      "confusion_matrix": [
+        [
+          433,
+          0
+        ],
+        [
+          67,
+          0
+        ]
+      ]
+    }
+  }
+}

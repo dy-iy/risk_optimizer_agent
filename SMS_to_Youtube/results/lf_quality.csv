@@ -1,0 +1,12 @@
+﻿lf_name,train_votes,train_ham_votes,train_spam_votes,train_coverage,train_conflict_rate,valid_votes,valid_accuracy,test_votes,test_accuracy
+lf_prize,0,0,0,0.000000,0.000000,0,,0,
+lf_free_offer,3,0,3,0.001779,0.000000,1,1.000000,0,
+lf_stop,0,0,0,0.000000,0.000000,0,,0,
+lf_short_reply,30,30,0,0.017794,0.000000,2,1.000000,3,0.666667
+lf_family,7,7,0,0.004152,0.000000,0,,0,
+lf_meeting,3,3,0,0.001779,0.000000,0,,0,
+lf_shortcode_txt,0,0,0,0.000000,0.000000,0,,0,
+lf_premium_call,0,0,0,0.000000,0.000000,0,,0,
+lf_winner_award,0,0,0,0.000000,0.000000,0,,0,
+lf_free_promo,15,0,15,0.008897,0.000000,5,1.000000,5,1.000000
+lf_personal_chat,826,826,0,0.489917,0.000000,57,0.543860,131,0.427481

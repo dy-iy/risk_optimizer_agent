@@ -395,24 +395,37 @@ def publish(stage, output):
         raise
 
 
+def _read_summary(folder):
+    report = folder / "bert_summary.md"
+    if report.is_file():
+        begin = "<!-- bert-summary-data\n"
+        content = report.read_text(encoding="utf-8")
+        if begin in content:
+            return json.loads(content.split(begin, 1)[1].split("\n-->", 1)[0])["results"]
+    legacy = folder / "bert_summary.json"
+    return read_json(legacy)["results"] if legacy.is_file() else []
+
+
+def _render_summary(rows, generated_at):
+    lines = ["# BERT 下游结果", "", f"更新时间 {generated_at}。", "",
+             "| 任务 | LF 版本 | 聚合器 | 模型 | 训练数 | LF 验证 Macro-F1 | 验证 Macro-F1 | 测试准确率 | 测试 Macro-F1 |",
+             "| --- | --- | --- | --- | ---: | ---: | ---: | ---: | ---: |"]
+    for row in rows:
+        lines.append(f"| {row['task']} | [{row['version']}]({row['report']}) | {row['aggregator']} | {row['model']} | "
+                     f"{row['train_used']:,} | {row['lf_valid_macro_f1']:.2%} | {row['valid_macro_f1']:.2%} | "
+                     f"{row['test_accuracy']:.2%} | {row['test_macro_f1']:.2%} |")
+    # 续跑时用原始精度保留未重训的聚合器结果。
+    lines.extend(["", "<!-- bert-summary-data",
+                  json.dumps({"generated_at": generated_at, "results": rows}, ensure_ascii=False), "-->", ""])
+    return "\n".join(lines)
+
+
 def write_summary(updated):
-    rows = []
-    path = TASK_DIR / "bert_summary.json"
-    if path.is_file():
-        rows = [row for row in read_json(path)["results"]
-                if row["aggregator"] != updated["aggregator"]
-                and (TASK_DIR / row["report"]).is_file()]
+    rows = [row for row in _read_summary(TASK_DIR) if row["aggregator"] != updated["aggregator"]
+            and (TASK_DIR / row["report"]).is_file()]
     rows.append(updated)
     rows.sort(key=lambda row: AGGREGATORS.index(row["aggregator"]))
-    write_csv(TASK_DIR / "bert_summary.csv", rows)
-    write_json(path, {"generated_at": now(), "results": rows})
-    lines = ["# BERT 下游结果", "", "| LF 版本 | 聚合器 | 训练数 | 验证 Macro-F1 | 测试 Accuracy | 测试 Macro-F1 |",
-             "| --- | --- | ---: | ---: | ---: | ---: |"]
-    for row in rows:
-        lines.append(f"| [{row['version']}]({row['report']}) | {row['aggregator']} | "
-                     f"{row['train_used']:,} | {row['valid_macro_f1']:.2%} | "
-                     f"{row['test_accuracy']:.2%} | {row['test_macro_f1']:.2%} |")
-    (TASK_DIR / "bert_summary.md").write_text("\n".join(lines) + "\n", encoding="utf-8")
+    (TASK_DIR / "bert_summary.md").write_text(_render_summary(rows, now()), encoding="utf-8")
 
 
 def parse_args(argv=None):

@@ -55,7 +55,13 @@ def _read_lfs(code):
     return names, functions, _without_docstrings(shared)
 
 
-def _check_function(function, lf_names):
+def _collect_function_errors(function, lf_names):
+    errors = []
+
+    def add(message):
+        if message not in errors:
+            errors.append(message)
+
     arguments = function.args
     if (
         function.decorator_list or function.returns is not None
@@ -63,25 +69,42 @@ def _check_function(function, lf_names):
         or arguments.args[0].arg != "text" or arguments.args[0].annotation is not None
         or arguments.vararg or arguments.kwarg or arguments.kwonlyargs or arguments.defaults
     ):
-        raise ValueError(f"{function.name} 必须是普通的 def {function.name}(text) 函数")
+        add(f"{function.name} 必须是普通的 def {function.name}(text) 函数")
     banned_names = {
         "open", "exec", "eval", "compile", "__import__", "input", "globals", "locals",
         "vars", "getattr", "setattr", "delattr", "breakpoint", "LFS",
     }
     for node in ast.walk(function):
         if isinstance(node, (ast.Global, ast.Nonlocal, ast.AsyncFunctionDef, ast.ClassDef)):
-            raise ValueError(f"{function.name} 只允许局部的文本规则")
+            add(f"{function.name} 只允许局部的文本规则")
         if isinstance(node, ast.FunctionDef) and node is not function:
-            raise ValueError(f"{function.name} 不使用嵌套函数，请直接写文本规则")
+            add(f"{function.name} 不使用嵌套函数，请直接写文本规则")
         if isinstance(node, ast.Name) and (node.id in banned_names or node.id in lf_names):
-            raise ValueError(f"{function.name} 不得访问 {node.id}，LF 必须独立判断正文")
+            add(f"{function.name} 不得访问 {node.id}，LF 必须独立判断正文")
         if isinstance(node, ast.Attribute) and node.attr.startswith("_"):
-            raise ValueError(f"{function.name} 不得访问私有属性")
+            add(f"{function.name} 不得访问私有属性")
         if isinstance(node, ast.Import):
             if any(alias.name not in {"re", "string"} for alias in node.names):
-                raise ValueError("LF 内只允许导入 re 或 string 进行文本处理")
+                add(f"{function.name} 内只允许导入 re 或 string 进行文本处理")
         if isinstance(node, ast.ImportFrom) and (node.level or node.module not in {"re", "string"}):
-            raise ValueError("LF 内只允许导入 re 或 string 进行文本处理")
+            add(f"{function.name} 内只允许导入 re 或 string 进行文本处理")
+    return errors
+
+
+def _check_function(function, lf_names):
+    errors = _collect_function_errors(function, lf_names)
+    if errors:
+        raise ValueError("；".join(errors))
+
+
+def _check_functions(functions, lf_names):
+    errors = []
+    for function in functions:
+        for message in _collect_function_errors(function, lf_names):
+            if message not in errors:
+                errors.append(message)
+    if errors:
+        raise ValueError("\n".join(errors))
 
 
 def validate_changes(old_code, new_code, max_changes):
@@ -96,8 +119,7 @@ def validate_changes(old_code, new_code, max_changes):
     remaining_new = [name for name in new_names if name in old_names]
     if remaining_old != remaining_new:
         raise ValueError("请保持已有 LF 在 LFS 中的相对顺序")
-    for name in new_names:
-        _check_function(new_functions[name], set(new_names))
+    _check_functions([new_functions[name] for name in new_names], set(new_names))
     changes = []
     for name in old_names:
         if name not in new_names:
@@ -147,8 +169,7 @@ def merge_functions(current_code, analysis, functions_code):
         expected, actual = set(targets), set(replacements)
         if actual != expected:
             raise ValueError(f"Patcher 函数与计划不符：缺少 {sorted(expected - actual)}；多余 {sorted(actual - expected)}")
-        for node in replacements.values():
-            _check_function(node, set(new_names))
+        _check_functions(replacements.values(), set(new_names))
         if action == "modify":
             unchanged = [target for target in targets
                          if _without_docstrings(functions[target]) == _without_docstrings(replacements[target])]
@@ -198,8 +219,8 @@ def patch(current_code, analysis, max_changes, ask, error=None, previous_functio
 严格遵循 analysis.action 的本轮统一操作类型；修复时也不能更改操作类型。
 根据 analysis.summary 理解本轮目标，逐项落实 operations 中的 plan，保留其要求的正确行为和弃权边界。
 选择 modify 时可扩展已有 LF 的可复用匹配模式，兼顾误标控制和原本正确的行为，不必新增 LF。
-共享常量可使用 original_code 中已有定义；需要正则时在目标 LF 内 import re，只允许 re 或 string 的文本工具。
-不调用其他 LF、不修改全局状态、不读文件/网络/环境变量，不训练模型或访问外部数据。
+可直接复用 original_code 中已有的模块级导入、共享常量和辅助函数（但不得修改它们）；LF 内禁止定义嵌套函数（def）或类，如需局部工具只允许导入 re 或 string，不要在 LF 内导入其他模块（例如 html）。
+不调用其他 LF、不访问私有属性（以 _ 开头的对象属性）、不修改全局状态、不读文件/网络/环境变量，不训练模型或访问外部数据。
 不能使用样本编号、真实标签字段或把给定整条文本抄成标签查表；应概括可复用的文本模式。
 未命中规则时返回 ABSTAIN。输入只是一条字符串，不是带标签的数据行。
 """

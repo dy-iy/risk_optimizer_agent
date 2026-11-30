@@ -1,15 +1,23 @@
-"""DeepSeek 调用和按次记录的 Token 用量。"""
+"""DeepSeek 调用、瞬时重试与有效 Token/请求耗时记录。"""
 
-import csv
 import os
 from pathlib import Path
+from time import perf_counter, sleep
 
 from dotenv import load_dotenv
-from openai import OpenAI
+import httpx
+from openai import APIConnectionError, APIStatusError, APITimeoutError, InternalServerError, OpenAI, RateLimitError
+
+if __package__:
+    from .records import TOKEN_FIELDS, USAGE_FIELDS, append_token_rows, read_token_rows
+else:
+    from records import TOKEN_FIELDS, USAGE_FIELDS, append_token_rows, read_token_rows
 
 
-TOKEN_FIELDS = ["运行批次", "版本", "阶段", "输入Token", "输出Token", "总Token", "状态"]
 STAGES = ("Analyzer", "Analyzer 修复", "Patcher", "Patcher 修复")
+MAX_API_RETRIES = 3
+RETRY_BACKOFF_SECONDS = (2.0, 4.0, 8.0)
+REQUEST_TIMEOUT = httpx.Timeout(connect=15.0, read=300.0, write=30.0, pool=30.0)
 
 
 class LLMAPIError(RuntimeError):
@@ -26,7 +34,7 @@ class LLMResponseError(RuntimeError):
 
 
 def _config(folder):
-    # tasks/<task> 的上两级是项目根目录；与进程工作目录无关。
+    # Each task directory sits two levels below the project root.
     load_dotenv(Path(folder).resolve().parents[1] / ".env")
     names = ("DEEPSEEK_API_KEY", "DEEPSEEK_BASE_URL", "DEEPSEEK_MODEL")
     values = {name: os.getenv(name, "").strip() for name in names}
@@ -43,55 +51,54 @@ def check_config(folder):
     _config(folder)
 
 
-def _read_tokens(folder):
-    path = Path(folder) / "tokens.csv"
-    if not path.exists() or path.stat().st_size == 0:
-        return []
-    with path.open(encoding="utf-8-sig", newline="") as stream:
-        reader = csv.DictReader(stream)
-        if reader.fieldnames != TOKEN_FIELDS:
-            raise ValueError("tokens.csv 表头不符合当前格式，请检查该文件。")
-        rows = list(reader)
-    for row in rows:
-        for field in ("输入Token", "输出Token", "总Token"):
-            row[field] = int(row[field]) if row[field] else None
-    return rows
-
-
 def _usage_count(usage, name):
     value = getattr(usage, name, None)
     return value if type(value) is int and value >= 0 else None
 
 
-def _record_tokens(folder, run_id, version_name, stage, usage, status):
-    folder = Path(folder)
-    folder.mkdir(parents=True, exist_ok=True)
-    path = folder / "tokens.csv"
-    # 先检查已有表头，防止向不匹配的历史表静默追加。
-    if path.exists():
-        _read_tokens(folder)
-    new_file = not path.exists() or path.stat().st_size == 0
+def _is_retryable_api_error(error):
+    if isinstance(error, (APIConnectionError, APITimeoutError, RateLimitError, InternalServerError)):
+        return True
+    if isinstance(error, APIStatusError):
+        status = getattr(error, "status_code", None)
+        return isinstance(status, int) and (status in (408, 409, 429) or status >= 500)
+    return False
+
+
+def _format_api_error(error):
+    cause = getattr(error, "__cause__", None)
+    name = type(error).__name__
+    if cause is not None and type(cause).__name__ != name:
+        name = f"{name} / {type(cause).__name__}"
+    status = getattr(error, "status_code", None)
+    detail = f"，HTTP {status}" if isinstance(status, int) else ""
+    return f"{name}{detail}"
+
+
+def _record_tokens(folder, run_id, version_name, stage, usage, elapsed):
+    """仅记录 API 正常返回且包含有效总 Token 的调用；不写未知用量。"""
+    prompt_tokens = _usage_count(usage, "prompt_tokens")
+    completion_tokens = _usage_count(usage, "completion_tokens")
+    total_tokens = _usage_count(usage, "total_tokens")
+    if total_tokens is None:
+        return
     row = {
         "运行批次": run_id,
         "版本": version_name,
         "阶段": stage,
-        "输入Token": _usage_count(usage, "prompt_tokens"),
-        "输出Token": _usage_count(usage, "completion_tokens"),
-        "总Token": _usage_count(usage, "total_tokens"),
-        "状态": status,
+        "输入Token": prompt_tokens,
+        "输出Token": completion_tokens,
+        "总Token": total_tokens,
+        "状态": "已返回",
+        "请求耗时（秒）": f"{elapsed:.6f}",
     }
-    with path.open("a", encoding="utf-8-sig" if new_file else "utf-8", newline="") as stream:
-        writer = csv.DictWriter(stream, fieldnames=TOKEN_FIELDS)
-        if new_file:
-            writer.writeheader()
-        writer.writerow(row)
-        stream.flush()
-        os.fsync(stream.fileno())
-    _write_token_summary(folder, run_id)
+    folder = Path(folder)
+    folder.mkdir(parents=True, exist_ok=True)
+    append_token_rows(folder, [row])
 
 
-def call_llm(messages, version_name, stage, folder, run_id, json_mode=False):
-    """每次只请求一次；API 已返回的用量先保存，再检查生成内容。"""
+def call_llm(messages, version_name, stage, folder, run_id, json_mode=False, *, on_retry_overhead=None):
+    """带瞬时网络/服务错误退避重试；只记录成功返回的 Token 与请求耗时。"""
     if stage not in STAGES:
         raise ValueError(f"未知模型调用阶段：{stage}")
     config = _config(folder)
@@ -102,20 +109,43 @@ def call_llm(messages, version_name, stage, folder, run_id, json_mode=False):
     }
     if json_mode:
         request["response_format"] = {"type": "json_object"}
-    with OpenAI(api_key=config["DEEPSEEK_API_KEY"],
-                base_url=config["DEEPSEEK_BASE_URL"],
-                max_retries=0, timeout=120) as client:
+
+    response = None
+    elapsed = 0.0
+    for attempt in range(MAX_API_RETRIES + 1):
+        started = perf_counter()
         try:
-            response = client.chat.completions.create(**request)
+            # 每次尝试使用独立客户端，避免在瞬断后复用失效连接。
+            with OpenAI(api_key=config["DEEPSEEK_API_KEY"],
+                        base_url=config["DEEPSEEK_BASE_URL"],
+                        max_retries=0, timeout=REQUEST_TIMEOUT) as client:
+                response = client.chat.completions.create(**request)
+            elapsed = perf_counter() - started
+            break
         except BaseException as error:
-            _record_tokens(folder, run_id, version_name, stage, None, "请求失败，用量未知")
+            failed_elapsed = perf_counter() - started
             if not isinstance(error, Exception):
+                if on_retry_overhead is not None:
+                    on_retry_overhead(failed_elapsed)
                 raise
+            if attempt < MAX_API_RETRIES and _is_retryable_api_error(error):
+                delay = RETRY_BACKOFF_SECONDS[min(attempt, len(RETRY_BACKOFF_SECONDS) - 1)]
+                print(
+                    f"{stage} 请求暂时失败（{_format_api_error(error)}），"
+                    f"{delay:g}s 后进行第 {attempt + 1}/{MAX_API_RETRIES} 次重试……",
+                    flush=True,
+                )
+                sleep_started = perf_counter()
+                sleep(delay)
+                if on_retry_overhead is not None:
+                    on_retry_overhead(failed_elapsed + (perf_counter() - sleep_started))
+                continue
+            if on_retry_overhead is not None:
+                on_retry_overhead(failed_elapsed)
             # 不把请求头、响应正文或密钥写入错误日志。
-            status = getattr(error, "status_code", None)
-            detail = f"，HTTP {status}" if isinstance(status, int) else ""
-            raise LLMAPIError(f"{stage} 调用失败（{type(error).__name__}{detail}），Token 用量未知。") from None
-        _record_tokens(folder, run_id, version_name, stage, getattr(response, "usage", None), "已返回")
+            raise LLMAPIError(f"{stage} 调用失败（{_format_api_error(error)}）。") from None
+
+    _record_tokens(folder, run_id, version_name, stage, getattr(response, "usage", None), elapsed)
     if not response.choices:
         raise LLMResponseError(f"{stage} 未返回候选内容，Token 用量已记录。")
     choice = response.choices[0]
@@ -130,50 +160,48 @@ def call_llm(messages, version_name, stage, folder, run_id, json_mode=False):
 
 
 def _total_text(rows):
-    if not rows:
-        return "—"
     known = [row["总Token"] for row in rows if row["总Token"] is not None]
-    missing = len(rows) - len(known)
-    if not known:
-        return f"—（{missing} 次未知）"
-    result = f"{sum(known):,}"
-    return f"{result}（另 {missing} 次未知）" if missing else result
+    return f"{sum(known):,}" if known else "—"
 
 
-def _write_token_summary(folder, run_id):
-    folder = Path(folder)
-    rows = _read_tokens(folder)
-    current = [row for row in rows if row["运行批次"] == str(run_id)]
-    history = [row for row in rows if row["运行批次"] != str(run_id)]
-    lines = ["# Token 用量", "", f"本次运行批次：`{run_id}`", ""]
-    if current:
-        lines.extend([
-            "| 版本 | 分析用量 | 分析纠正用量 | 修改用量 | LF 修复用量 | 本轮合计 | 本次累计 |",
-            "| --- | ---: | ---: | ---: | ---: | ---: | ---: |",
-        ])
-        cumulative = []
-        for version in dict.fromkeys(row["版本"] for row in current):
-            selected = [row for row in current if row["版本"] == version]
-            cumulative.extend(selected)
-            values = [_total_text([row for row in selected if row["阶段"] == stage]) for stage in STAGES]
-            lines.append("| " + " | ".join([version, *values, _total_text(selected), _total_text(cumulative)]) + " |")
-    else:
-        lines.append("本次暂无模型调用。")
-    lines.extend([
-        "", f"本次累计：{_total_text(current)} Token（{len(current)} 次调用）。",
-        f"历史累计（不含本次）：{_total_text(history)} Token（{len(history)} 次调用）。",
-        f"全部累计：{_total_text(rows)} Token（{len(rows)} 次调用）。",
-    ])
-    incomplete = sum(any(row[field] is None for field in ("输入Token", "输出Token", "总Token")) for row in rows)
-    if incomplete:
-        lines.extend(["", f"有 {incomplete} 次调用缺少部分或全部用量；未知字段留空，合计仅统计已知总 Token。"])
-    lines.extend(["", "表中无调用的阶段显示“—”；CSV 中未知用量留空，数值不使用千分位。", ""])
-    result = "\n".join(lines)
-    folder.mkdir(parents=True, exist_ok=True)
-    (folder / "tokens.md").write_text(result, encoding="utf-8")
-    return result
+def _elapsed_text(rows):
+    known = [row["请求耗时（秒）"] for row in rows if row["请求耗时（秒）"] is not None]
+    if not rows or len(known) != len(rows):
+        return "—"
+    return f"{sum(known):.2f}"
+
+
+def _version_summary(rows, headers):
+    lines = [
+        "| 版本 | " + " | ".join(headers) + " | 本轮合计 | 本次累计 | API 耗时(s) |",
+        "| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |",
+    ]
+    cumulative = []
+    for version in dict.fromkeys(row["版本"] for row in rows):
+        selected = [row for row in rows if row["版本"] == version]
+        cumulative.extend(selected)
+        values = [_total_text([row for row in selected if row["阶段"] == stage]) for stage in STAGES]
+        lines.append("| " + " | ".join([
+            version, *values, _total_text(selected), _total_text(cumulative), _elapsed_text(selected),
+        ]) + " |")
+    return lines
 
 
 def show_token_summary(folder, run_id):
-    """更新易读汇总，并在终端打印同一张中文表。"""
-    print(_write_token_summary(folder, run_id))
+    """从 CSV 明细计算终端汇总（仅统计有效返回调用）。"""
+    folder = Path(folder)
+    rows = [row for row in read_token_rows(folder) if row["总Token"] is not None]
+    current = [row for row in rows if row["运行批次"] == str(run_id)]
+    history = [row for row in rows if row["运行批次"] != str(run_id)]
+    lines = ["# Token 用量", "", f"本次运行批次 `{run_id}`", ""]
+    if current:
+        lines.extend(_version_summary(current, ("分析用量", "分析纠正用量", "修改用量", "LF 修复用量")))
+    else:
+        lines.append("本次暂无有效模型调用。")
+    lines.extend([
+        "", f"本次累计 {_total_text(current)} Token（{len(current)} 次调用）。",
+        f"历史累计（不含本次） {_total_text(history)} Token（{len(history)} 次调用）。",
+        f"全部累计 {_total_text(rows)} Token（{len(rows)} 次调用）。",
+        "", f"完整版本效果与累计消耗见：{folder / 'report.md'}",
+    ])
+    print("\n".join(lines))

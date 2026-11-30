@@ -127,7 +127,7 @@ def _load_version(folder, version_name, data, data_hashes, aggregator="Snorkel")
     return result
 
 
-def compare_split(old, new, old_names, new_names, rows, *, with_gold=False):
+def compare_split(old, new, old_names, new_names, rows, *, with_gold=False, include_samples=True):
     """输入已按同一组 ID 对齐；LF 按名称对齐，缺失列视为弃权。"""
     names = list(dict.fromkeys([*old_names, *new_names]))
     n = len(rows)
@@ -183,6 +183,8 @@ def compare_split(old, new, old_names, new_names, rows, *, with_gold=False):
             "accuracy_before": old_metrics["accuracy"], "accuracy_after": new_metrics["accuracy"],
             "macro_f1_before": old_metrics["macro_f1"], "macro_f1_after": new_metrics["macro_f1"],
         }
+    if not include_samples:
+        return summary, []
     details = []
     for i, row in enumerate(rows):
         vote_changes = {names[j]: {"before": int(before[i, j]), "after": int(after[i, j])}
@@ -212,7 +214,7 @@ def compare_split(old, new, old_names, new_names, rows, *, with_gold=False):
     return summary, details
 
 
-def _report(impact):
+def _report(impact, include_samples=False):
     lines = [f"# {impact['old_version']} → {impact['new_version']} · {impact['aggregator']}", "",
              "| 指标 | 训练集 | 验证集 |", "| --- | ---: | ---: |"]
     train, valid = (impact["splits"][key] for key in SPLITS)
@@ -228,6 +230,7 @@ def _report(impact):
         ("投票未变但聚合预测变化", lambda s: s["prediction_changed_without_vote_change"]),
         ("LF 冲突", lambda s: f"{s['conflicts']['before']} → {s['conflicts']['after']}"),
         ("概率变化样本", lambda s: s["probabilities"]["changed_samples"]),
+        ("最大概率差的均值", lambda s: f"{s['probabilities']['mean_max_abs_delta']:.6f}"),
     ]
     lines.extend(f"| {title} | {value(train)} | {value(valid)} |" for title, value in rows)
     quality = valid["validation_quality"]
@@ -235,11 +238,25 @@ def _report(impact):
                   f"| 全量准确率 | {quality['accuracy_before']:.2%} | {quality['accuracy_after']:.2%} |",
                   f"| 全量 Macro-F1 | {quality['macro_f1_before']:.2%} | {quality['macro_f1_after']:.2%} |", "",
                   f"验证集：修复 {quality['fixed_samples']} · 退化 {quality['regressed_samples']} · 新增误标 {quality['newly_wrong_samples']}", "",
-                  "[样本明细](impact_samples.csv)", ""])
+                  ""])
+    changed_lfs = list(dict.fromkeys([*train["changed_lfs"], *valid["changed_lfs"]]))
+    if changed_lfs:
+        lines.extend(["| LF | 训练集投票变化 | 验证集投票变化 |", "| --- | ---: | ---: |"])
+        lines.extend(f"| {name} | {train['changed_lfs'].get(name, 0)} | {valid['changed_lfs'].get(name, 0)} |"
+                     for name in changed_lfs)
+        lines.append("")
+    if include_samples:
+        lines.extend(["[样本明细](impact_samples.csv)", ""])
+    lines.extend(["<details>", "<summary>比较依据</summary>", "",
+                  f"概率变化阈值 {impact['probability_tolerance']:g}。", "",
+                  "| 输入 | 修改前 SHA-256 | 修改后 SHA-256 |", "| --- | --- | --- |"])
+    before, after = (impact["input_sha256"][key] for key in ("before", "after"))
+    lines.extend(f"| {path} | {before[path]} | {after[path]} |" for path in before)
+    lines.extend(["", "</details>", ""])
     return "\n".join(lines)
 
 
-def record_impact(folder, old_version, new_version, aggregator="Snorkel"):
+def record_impact(folder, old_version, new_version, aggregator="Snorkel", *, include_samples=False):
     """离线或迭代后调用同一路径；所有输入校验成功后才写入新版本报告。"""
     folder = Path(folder).resolve()
     if old_version == new_version:
@@ -268,16 +285,21 @@ def record_impact(folder, old_version, new_version, aggregator="Snorkel"):
     details = []
     for split in SPLITS:
         summary, samples = compare_split(old["splits"][split], new["splits"][split],
-                                         old["lf_names"], new["lf_names"], data[split], with_gold=split == "valid")
+                                         old["lf_names"], new["lf_names"], data[split], with_gold=split == "valid",
+                                         include_samples=include_samples)
         impact["splits"][split] = summary
         details.extend({"split": split, **sample} for sample in samples)
     output = folder / "versions" / new_version / aggregator
-    (output / "impact.json").write_text(json.dumps(impact, ensure_ascii=False, indent=2, allow_nan=False) + "\n", encoding="utf-8")
-    (output / "impact.md").write_text(_report(impact), encoding="utf-8")
-    with (output / "impact_samples.csv").open("w", encoding="utf-8-sig", newline="") as stream:
-        writer = csv.DictWriter(stream, fieldnames=list(details[0]))
-        writer.writeheader()
-        writer.writerows(details)
+    samples_path = output / "impact_samples.csv"
+    if include_samples:
+        with samples_path.open("w", encoding="utf-8-sig", newline="") as stream:
+            writer = csv.DictWriter(stream, fieldnames=list(details[0]))
+            writer.writeheader()
+            writer.writerows(details)
+    else:
+        samples_path.unlink(missing_ok=True)
+    (output / "impact.md").write_text(_report(impact, include_samples), encoding="utf-8")
+    (output / "impact.json").unlink(missing_ok=True)
     return impact
 
 
@@ -297,11 +319,12 @@ def main():
     parser.add_argument("--old-version", required=True, help="修改前版本，例如 v9")
     parser.add_argument("--new-version", required=True, help="修改后版本，例如 v10")
     parser.add_argument("--aggregator", choices=[*AGGREGATORS, "all"], default="all", help="默认记录两种聚合器")
+    parser.add_argument("--samples", action="store_true", help="另导出逐样本 CSV")
     args = parser.parse_args()
     folder = Path(__file__).resolve().parents[1]
     aggregators = AGGREGATORS if args.aggregator == "all" else (args.aggregator,)
     for aggregator in aggregators:
-        impact = record_impact(folder, args.old_version, args.new_version, aggregator)
+        impact = record_impact(folder, args.old_version, args.new_version, aggregator, include_samples=args.samples)
         show_impact(impact)
         print("记录：", folder / "versions" / args.new_version / aggregator / "impact.md")
 
